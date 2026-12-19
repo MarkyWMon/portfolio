@@ -3,7 +3,7 @@ title: "BHASVIC AI Live Captions"
 summary: "A web app I built for live transcription, translation and summaries at college events."
 category: "work"
 year: "2026"
-order: 7
+order: 8
 cover: "/covers/live-captions.jpg"
 ---
 A web app I built for live captioning at college events (2026). It uses the Gemini Live API for live transcription, translation and summaries.

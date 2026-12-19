@@ -3,7 +3,7 @@ title: "4DX Team Focus App with AI Reports"
 summary: "A web app I built to help my teams use the 4 Disciplines of Execution."
 category: "work"
 year: "2026"
-order: 8
+order: 9
 cover: "/covers/4dx-team-focus.jpg"
 ---
 A web app I built (2026) to help my teams use the 4 Disciplines of Execution method: a small number of important goals, lead measures, a visible scoreboard and weekly review meetings.
