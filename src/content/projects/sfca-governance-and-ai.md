@@ -13,8 +13,10 @@ Chapter 8 of the Sixth Form Colleges Association's "Developments in AI" series, 
 
 The chapter is for governors and senior leaders. It covers:
 
-- the DfE and Ofsted positions on AI in education
-- choosing between the Microsoft and Google ecosystems
+- the DfE and Ofsted positions on AI in education, and how colleges should respond
+- choosing between the Microsoft and Google ecosystems, and buying AI tools responsibly
 - the risks of free consumer AI tools compared with enterprise tools
-- data protection and the questions governing bodies should ask
-- practical next steps for colleges
+- data protection and student privacy, bias, and fair access to AI
+- human oversight, staff training, student induction and academic integrity
+- the responsibilities of leaders and governors, and the questions governing bodies should ask
+- practical recommendations drawn from BHASVIC's early experience
