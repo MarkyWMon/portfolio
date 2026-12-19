@@ -17,7 +17,7 @@ const projects = defineCollection({
     videos: z.array(z.object({ id: z.string(), title: z.string(), note: z.string().optional() })).optional(),
     files: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
     links: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
-    video: z.object({ id: z.string(), title: z.string() }).optional(),
+    video: z.object({ id: z.string(), title: z.string(), embed: z.boolean().optional() }).optional(),
     draft: z.boolean().optional(),
   }),
 });

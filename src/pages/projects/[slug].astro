@@ -24,7 +24,14 @@ const pad = (n: number) => String(n).padStart(2, '0');
   <div class="wrap">
     <div class="article">
       <div>
-        {d.video && (
+        {d.video && d.video.embed === false && (
+          <a class="video video-link" href={`https://www.youtube.com/watch?v=${d.video.id}`} target="_blank" rel="noopener">
+            <img src={`https://i.ytimg.com/vi/${d.video.id}/hqdefault.jpg`} alt="" width="480" height="360" onerror="this.remove()" />
+            <span class="play" aria-hidden="true">▶</span>
+            <span class="vl-cap"><b>{d.video.title}</b><span>Plays on YouTube</span></span>
+          </a>
+        )}
+        {d.video && d.video.embed !== false && (
           <div class="video">
             <iframe src={`https://www.youtube-nocookie.com/embed/${d.video.id}`} title={d.video.title} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>

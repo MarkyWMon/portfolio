@@ -121,3 +121,10 @@ footer.site a{color:#fff}
 .lightbox.zoom .lb-stage{overflow:auto;align-items:flex-start;justify-content:center;padding:0 12px 20px}
 .lightbox.zoom .lb-img{max-height:none;max-width:none;width:min(1500px,calc(100vw - 140px));cursor:zoom-out}
 .lightbox.zoom .lb-prev,.lightbox.zoom .lb-next{position:sticky;top:45%}
+
+.video-link{display:block;text-decoration:none;color:#fff}
+.video-link img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .15s}
+.video-link:hover img{opacity:.9}
+.video-link .play{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:84px;height:60px;border-radius:14px;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;font-size:26px}
+.video-link .vl-cap{position:absolute;left:0;right:0;bottom:0;padding:28px 20px 16px;background:linear-gradient(transparent,rgba(20,22,28,.9))}
+.video-link .vl-cap b{display:block;font-size:17px}.video-link .vl-cap span{font-size:14px;color:var(--soft-text)}
