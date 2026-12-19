@@ -13,7 +13,7 @@ const projects = defineCollection({
     cover: z.string(),
     role: z.string().optional(),
     gallery: z.array(z.object({ src: z.string(), alt: z.string(), caption: z.string().optional() })).optional(),
-    slides: z.array(z.object({ dir: z.string(), count: z.number(), title: z.string() })).optional(),
+    slides: z.array(z.object({ dir: z.string(), count: z.number(), title: z.string(), portrait: z.boolean().optional() })).optional(),
     files: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
     draft: z.boolean().optional(),
   }),

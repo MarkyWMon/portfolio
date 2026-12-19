@@ -1,5 +1,5 @@
 ---
-title: "BHASVIC Live Captions"
+title: "BHASVIC AI Live Captions"
 summary: "A web app I built for live transcription, translation and summaries at college events."
 category: "work"
 year: "2026"

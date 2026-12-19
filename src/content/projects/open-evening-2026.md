@@ -1,12 +1,12 @@
 ---
-title: "Open Evening 2026: Stage and Films"
+title: "Open Evening 2026: AI-Assisted Stage and Films"
 summary: "Moving the open evening talk from a lectern to a seated conversation, with AI tools used to plan the stage and produce the films."
 category: "work"
 year: "2026"
 order: 5
 cover: "/covers/open-evening-2026.jpg"
 gallery: [{"src": "/img/oe_before.jpg", "alt": "The hall with a lectern at the centre of the stage", "caption": "Before: the lectern set-up"}, {"src": "/img/oe_render.jpg", "alt": "AI image of the planned stage with sofa, armchair and rug", "caption": "Gemini's image of the planned stage"}, {"src": "/img/oe_sketch.jpg", "alt": "Pencil sketch of the stage layout", "caption": "My original sketch"}, {"src": "/img/oe_lucid.jpg", "alt": "Lucid diagram of the stage layout", "caption": "The Lucid diagram Claude made from it"}]
-slides: [{"dir": "openevening", "count": 13, "title": "Case study"}]
+slides: [{"dir": "openevening", "count": 13, "title": "Case study", "portrait": true}]
 ---
 For the November 2026 open evening, the main talk changed from lectern presentations to a seated conversation between the Principal and two students. I used AI tools to plan the stage and to produce the films shown during the evening.
 

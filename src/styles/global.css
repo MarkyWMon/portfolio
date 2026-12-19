@@ -52,9 +52,13 @@ aside.side .files a{display:block;background:#fff;border:1px solid var(--line);b
 .gallery figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 .deck{margin:16px 0 40px}
 .deck h3{font-size:20px;margin:0 0 12px}
-.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.strip img{flex:0 0 min(720px,88%);scroll-snap-align:start;border-radius:10px;border:1px solid var(--line);background:#fff;aspect-ratio:16/9;object-fit:contain}
-.deck .controls{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted)}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:1px solid var(--line);border-radius:12px;background:#fff}
+.strip::-webkit-scrollbar{display:none}
+.strip a.page{flex:0 0 100%;scroll-snap-align:start;display:block}
+.strip img{width:100%;height:auto;display:block}
+.deck.portrait .strip{max-width:760px}
+.deck .controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:15px;color:var(--muted);margin-top:12px}
+.deck .controls a{margin-left:auto}
 .deck button{font:inherit;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:6px 14px;cursor:pointer}
 .timeline{display:flex;flex-direction:column;gap:14px}
 .role-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;display:grid;grid-template-columns:150px 1fr;gap:16px}

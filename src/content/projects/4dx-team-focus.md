@@ -1,5 +1,5 @@
 ---
-title: "4DX Team Focus App"
+title: "4DX Team Focus App with AI Reports"
 summary: "A web app I built to help my teams use the 4 Disciplines of Execution."
 category: "work"
 year: "2026"

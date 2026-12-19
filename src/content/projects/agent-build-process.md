@@ -1,5 +1,5 @@
 ---
-title: "Agent Specification and Build Process"
+title: "AI Agent Specification and Build Process"
 summary: "How BHASVIC specifies, builds, tests and releases Copilot Studio agents, using Claude Code and a Claude skill I wrote."
 category: "work"
 year: "2025–present"

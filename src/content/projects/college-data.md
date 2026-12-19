@@ -1,5 +1,5 @@
 ---
-title: "Improving the College's Use of Data"
+title: "Improving the College's Data Maturity"
 summary: "A programme to improve data ownership, quality and reporting, measured against the Jisc data maturity framework."
 category: "work"
 year: "2025–present"
