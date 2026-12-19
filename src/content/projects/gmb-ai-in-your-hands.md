@@ -5,7 +5,7 @@ category: "training"
 year: "2026"
 order: 2
 cover: "/covers/gmb-ai-in-your-hands.jpg"
-slides: [{"dir": "gmb", "count": 43, "title": "Session slides"}]
+slides: [{"dir": "gmb", "count": 43, "title": "AI in Your Hands: session slides"}]
 ---
 Online AI training sessions for education support staff, run for the GMB union in 2026.
 

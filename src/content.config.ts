@@ -7,7 +7,7 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
-    category: z.enum(['work', 'training', 'speaking', 'writing', 'sector']),
+    category: z.enum(['work', 'training', 'speaking', 'writing', 'sector', 'earlier']),
     year: z.string(),
     order: z.number(),
     cover: z.string(),
@@ -15,6 +15,8 @@ const projects = defineCollection({
     gallery: z.array(z.object({ src: z.string(), alt: z.string(), caption: z.string().optional() })).optional(),
     slides: z.array(z.object({ dir: z.string(), count: z.number(), title: z.string(), portrait: z.boolean().optional() })).optional(),
     files: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
+    links: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
+    video: z.object({ id: z.string(), title: z.string() }).optional(),
     draft: z.boolean().optional(),
   }),
 });

@@ -5,6 +5,7 @@ category: "work"
 year: "2025–present"
 order: 3
 cover: "/covers/college-data.jpg"
+links: [{"label": "Jisc case study: data transformation at BHASVIC", "href": "https://www.jisc.ac.uk/case-studies/from-understanding-to-change-data-transformation-at-bhasvic"}]
 ---
 A programme to improve how BHASVIC manages and uses data (2025–present), measured against the Jisc data maturity framework.
 
@@ -17,4 +18,4 @@ Starting point (Jisc assessment, 2025): 2.6 out of 5 overall. Senior leadership 
 - A medallion data warehouse (bronze, silver, gold), supported by Jisc, taking data from the Unit-e MIS, with a Microsoft Fabric capacity for pipeline work.
 - Senior leadership dashboards in Power BI, built with Claude Code and Power BI MCP servers. The current model has 22 pages, 49 tables and 603 DAX measures. A specification has been written to move its logic into the warehouse.
 
-I presented this work at the AoC Conference in November 2026, in a breakout session called "If you don't own your data, who will?".
+Jisc published a case study on the first stage of this work in September 2026. I presented it at the AoC annual conference in November 2026 ("If you don't own your data, who will?") and at the Real MIS Senior Leadership Conference in December 2026.

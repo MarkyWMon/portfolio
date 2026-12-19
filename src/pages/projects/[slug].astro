@@ -24,6 +24,11 @@ const pad = (n: number) => String(n).padStart(2, '0');
   <div class="wrap">
     <div class="article">
       <div>
+        {d.video && (
+          <div class="video">
+            <iframe src={`https://www.youtube-nocookie.com/embed/${d.video.id}`} title={d.video.title} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        )}
         <div class="prose"><Content /></div>
         {d.gallery && (
           <>
@@ -54,6 +59,12 @@ const pad = (n: number) => String(n).padStart(2, '0');
       </div>
       <aside class="side">
         <img src={d.cover} alt="" width="1600" height="900" />
+        {d.links && (
+          <div class="files">
+            <h3>Links</h3>
+            {d.links.map((l) => <a href={l.href} rel="noopener">{l.label} ↗</a>)}
+          </div>
+        )}
         {d.files && (
           <div class="files">
             <h3>Downloads</h3>

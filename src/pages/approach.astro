@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+const principles = [
+  { t: 'Build Your Own Donkey', d: 'Move staff and students from personal AI accounts with no oversight to AI tools the college owns and governs, with data protection and controls in place. Most colleges cannot afford an expensive custom platform; reliable agents built on tools they already license are achievable. The choice of vendor follows from governance, not the other way round.', link: { href: '/projects/build-your-own-donkey/', label: 'Watch the Jisc session' } },
+  { t: 'Teaching comes first', d: 'AI tutors are designed to take students through a problem step by step rather than give them the answer. The teaching approach is designed first, and the technology second.' },
+  { t: 'Governance from the start', d: 'Data protection, audit logging, retention, tenant controls and row-level security are part of the design, not added afterwards.' },
+  { t: 'Choice of tools', d: 'The right tool for the job, judged on teaching value, cost and data governance. I have assessed and procured Claude for Enterprise and ChatGPT Enterprise alongside Microsoft Copilot.' },
+  { t: 'Human approval', d: 'Agents that spend money, publish anything or handle sensitive data show their output to a person for approval before acting.' },
+  { t: 'Model costs', d: 'Lighter models for high-volume work, and stronger models for decisions, sensitive data and final outputs.' },
+  { t: 'Digital skills, not only AI', d: 'Young people use technology often but are not automatically skilled with it. Capability means knowing when to use a tool, how to use it, and how to check and take responsibility for what it produces. AI is broader than chatbots: it includes predictive and embedded systems too.' },
+  { t: 'AI as an intern, not a replacement', d: 'How I frame AI for staff: useful but not magic. Give it real documents to work from, check and humanise what it produces, and use licensed tools, which are better as well as safer.' },
+];
+---
+<Base title="Approach to AI · Mark Monahan" current="Approach">
+  <section class="project-hero">
+    <div class="wrap">
+      <h1>Approach to AI</h1>
+      <p class="summary">The principles behind how I lead AI work in a college.</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="principles">
+      {principles.map((p) => (
+        <div class="panel">
+          <h2>{p.t}</h2>
+          <p>{p.d}</p>
+          {p.link && <p><a href={p.link.href}>{p.link.label}</a></p>}
+        </div>
+      ))}
+    </div>
+  </div>
+</Base>
