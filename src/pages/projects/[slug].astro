@@ -35,7 +35,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
             <h2>Images</h2>
             <div class="gallery">
               {d.gallery.map((g) => (
-                <figure><a href={g.src}><img src={g.src} alt={g.alt} loading="lazy" /></a>{g.caption && <figcaption>{g.caption}</figcaption>}</figure>
+                <figure><a href={g.src} data-lb="gallery" data-caption={g.caption || g.alt}><img src={g.src} alt={g.alt} loading="lazy" /></a>{g.caption && <figcaption>{g.caption}</figcaption>}</figure>
               ))}
             </div>
           </>
@@ -45,14 +45,14 @@ const pad = (n: number) => String(n).padStart(2, '0');
             <h3>{s.title}</h3>
             <div class="strip" tabindex="0" aria-label={`${s.title}: ${s.count} ${s.portrait ? 'pages' : 'slides'}. Use the buttons or scroll sideways.`}>
               {Array.from({ length: s.count }, (_, i) => (
-                <a href={`/slides/${s.dir}/${pad(i + 1)}.jpg`} class="page"><img src={`/slides/${s.dir}/${pad(i + 1)}.jpg`} alt={`${s.title}, ${s.portrait ? 'page' : 'slide'} ${i + 1} of ${s.count}`} loading={i < 2 ? 'eager' : 'lazy'} width={s.portrait ? 1600 : 1280} height={s.portrait ? 2263 : 720} /></a>
+                <a href={`/slides/${s.dir}/${pad(i + 1)}.jpg`} class="page" data-lb={s.dir} data-caption={`${s.title}, ${s.portrait ? 'page' : 'slide'} ${i + 1} of ${s.count}`}><img src={`/slides/${s.dir}/${pad(i + 1)}.jpg`} alt={`${s.title}, ${s.portrait ? 'page' : 'slide'} ${i + 1} of ${s.count}`} loading={i < 2 ? 'eager' : 'lazy'} width={s.portrait ? 1600 : 1280} height={s.portrait ? 2263 : 720} /></a>
               ))}
             </div>
             <div class="controls">
               <button type="button" data-prev aria-label="Previous">← Previous</button>
               <span data-pos aria-live="polite">1 of {s.count}</span>
               <button type="button" data-next aria-label="Next">Next →</button>
-              <a data-full href={`/slides/${s.dir}/01.jpg`}>Open full size</a>
+              <a data-full href={`/slides/${s.dir}/01.jpg`}>View larger</a>
             </div>
           </div>
         ))}
@@ -74,7 +74,43 @@ const pad = (n: number) => String(n).padStart(2, '0');
       </aside>
     </div>
   </div>
+  <dialog class="lightbox" aria-label="Image viewer">
+    <div class="lb-bar"><span class="lb-count" aria-live="polite"></span><button type="button" class="lb-close" aria-label="Close">Close ✕</button></div>
+    <div class="lb-stage">
+      <button type="button" class="lb-prev" aria-label="Previous">‹</button>
+      <img class="lb-img" alt="" />
+      <button type="button" class="lb-next" aria-label="Next">›</button>
+    </div>
+    <p class="lb-cap"></p>
+  </dialog>
   <script>
+    const dlg = document.querySelector('dialog.lightbox') as HTMLDialogElement;
+    const lbImg = dlg.querySelector('.lb-img') as HTMLImageElement;
+    const lbCap = dlg.querySelector('.lb-cap') as HTMLElement;
+    const lbCount = dlg.querySelector('.lb-count') as HTMLElement;
+    let group: HTMLAnchorElement[] = [];
+    let idx = 0;
+    const show = (i: number) => {
+      idx = (i + group.length) % group.length;
+      const a = group[idx];
+      lbImg.src = a.href;
+      lbImg.alt = a.querySelector('img')?.alt || '';
+      lbCap.textContent = a.dataset.caption || '';
+      lbCount.textContent = group.length > 1 ? `${idx + 1} of ${group.length}` : '';
+      dlg.classList.toggle('single', group.length < 2);
+    };
+    const open = (a: HTMLAnchorElement) => {
+      group = Array.from(document.querySelectorAll<HTMLAnchorElement>(`a[data-lb="${a.dataset.lb}"]`));
+      show(group.indexOf(a));
+      dlg.showModal();
+    };
+    document.querySelectorAll<HTMLAnchorElement>('a[data-lb]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(a); }));
+    dlg.querySelector('.lb-prev')!.addEventListener('click', () => show(idx - 1));
+    dlg.querySelector('.lb-next')!.addEventListener('click', () => show(idx + 1));
+    dlg.querySelector('.lb-close')!.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg || (e.target as HTMLElement).classList.contains('lb-stage')) dlg.close(); });
+    dlg.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') show(idx + 1); if (e.key === 'ArrowLeft') show(idx - 1); });
+    dlg.addEventListener('close', () => { lbImg.removeAttribute('src'); });
     document.querySelectorAll<HTMLElement>('[data-deck]').forEach((deck) => {
       const strip = deck.querySelector('.strip') as HTMLElement;
       const items = Array.from(strip.querySelectorAll<HTMLAnchorElement>('a.page'));
@@ -82,6 +118,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
       const full = deck.querySelector('[data-full]') as HTMLAnchorElement;
       const current = () => Math.round(strip.scrollLeft / strip.clientWidth);
       const go = (i: number) => strip.scrollTo({ left: Math.max(0, Math.min(items.length - 1, i)) * strip.clientWidth, behavior: 'smooth' });
+      full.addEventListener('click', (e) => { e.preventDefault(); open(items[current()]); });
       deck.querySelector('[data-prev]')?.addEventListener('click', () => go(current() - 1));
       deck.querySelector('[data-next]')?.addEventListener('click', () => go(current() + 1));
       strip.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); } });
