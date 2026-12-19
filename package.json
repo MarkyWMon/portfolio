@@ -9,6 +9,7 @@
     "preview": "astro preview"
   },
   "devDependencies": {
+    "@types/node": "^24.19.5",
     "astro": "^7.5.2",
     "wrangler": "^4.176.0"
   }
