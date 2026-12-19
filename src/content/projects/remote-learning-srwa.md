@@ -6,9 +6,8 @@ year: "2020–2021"
 order: 3
 cover: "/covers/remote-learning-srwa.jpg"
 gallery: [{"src": "/img/earlier/remote-learning-analytics.jpg", "alt": "Google Meet analytics dashboard for staff", "caption": "Remote learning analytics: staff use of Google Meet"}, {"src": "/img/earlier/parents-evenings.jpg", "alt": "Online parents' evening booking screen", "caption": "Online parents' evenings"}]
-slides: [{"dir": "covid-preparing", "count": 25, "title": "Preparing for the worst: the first staff briefing, March 2020"}]
-files: [{"label": "Remote learning guidance for parents (PDF)", "href": "/files/earlier/remote-learning-guidance-for-parents.pdf"}]
-links: [{"label": "Live Lessons at SRWA (YouTube)", "href": "https://youtu.be/VP3SH1vZmr8"}, {"label": "Using Google Classroom (YouTube)", "href": "https://youtu.be/PLZs4fmXQ-o"}, {"label": "Submitting remote learning at W6 (YouTube)", "href": "https://youtu.be/exJ7eNs_d2E"}, {"label": "Virtual open evening 2020 (YouTube)", "href": "https://youtu.be/AAelyOxTg5I"}, {"label": "Year 9 options evening livestream (YouTube)", "href": "https://youtu.be/6y6EVMUg4NI"}, {"label": "End of year assembly 2020 (YouTube)", "href": "https://youtu.be/gkBJgRxoKoE"}, {"label": "Year 6 transition evening 2021 (YouTube)", "href": "https://youtu.be/qGPVu6vVvNA"}]
+slides: [{"dir": "covid-preparing", "count": 25, "title": "Preparing for the worst: the first staff briefing, March 2020"}, {"dir": "remote-learning-guidance", "count": 3, "title": "Remote learning guidance for parents", "portrait": true, "w": 1400, "h": 1980, "pdf": "/files/earlier/remote-learning-guidance-for-parents.pdf"}]
+videos: [{"id": "AAelyOxTg5I", "title": "Virtual open evening 2020", "note": "Live, branded event streamed with StreamYard"}, {"id": "6y6EVMUg4NI", "title": "Year 9 options evening livestream", "note": "Run on Run The World"}]
 ---
 
 As COVID-19 approached, I planned how students would get proper teaching from the first day of school closure. The first staff briefing, "Preparing for the worst", set out the plan: follow the normal timetable, use Google Classroom for all work, and run live lessons in Google Meet. The plan changed once it was in use, but the direction was right.

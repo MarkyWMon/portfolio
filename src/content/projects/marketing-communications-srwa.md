@@ -5,9 +5,9 @@ category: "earlier"
 year: "2016–2023"
 order: 2
 cover: "/covers/marketing-communications-srwa.jpg"
-gallery: [{"src": "/img/earlier/srwa-advert.jpg", "alt": "Sixth form newspaper advert", "caption": "Newspaper advertising for the sixth form"}, {"src": "/img/earlier/transition-cover.jpg", "alt": "Transition Programme 2019-20 cover", "caption": "Transition programme booklet in the academy brand"}]
-files: [{"label": "Academy prospectus redesign (PDF)", "href": "/files/earlier/srwa-prospectus-redesign.pdf"}]
-links: [{"label": "Open evening film 2020 (YouTube)", "href": "https://youtu.be/WDe3sTFX1RE"}, {"label": "The academy's YouTube channel", "href": "https://www.youtube.com/channel/UCSAqtmbaW49OSDFMl9snLBw"}, {"label": "The Sir Robert Woodard Academy website", "href": "https://www.srwa.woodard.co.uk/"}]
+gallery: [{"src": "/img/earlier/srwa-advert.jpg", "alt": "Sixth form newspaper advert", "caption": "Newspaper advertising for the sixth form"}]
+links: [{"label": "The academy's YouTube channel", "href": "https://www.youtube.com/channel/UCSAqtmbaW49OSDFMl9snLBw"}, {"label": "The Sir Robert Woodard Academy website", "href": "https://www.srwa.woodard.co.uk/"}]
+slides: [{"dir": "srwa-prospectus-redesign", "count": 36, "title": "Academy prospectus redesign", "portrait": true, "w": 1400, "h": 1980, "pdf": "/files/earlier/srwa-prospectus-redesign.pdf"}, {"dir": "srwa-prospectus-2018", "count": 36, "title": "Academy prospectus 2018", "portrait": true, "w": 1400, "h": 1980, "pdf": "/files/earlier/srwa-prospectus-2018.pdf"}, {"dir": "transition-programme", "count": 4, "title": "Transition programme booklet 2019-20", "portrait": true, "w": 1400, "h": 1964}]
 ---
 
 I led marketing and communications at The Sir Robert Woodard Academy.

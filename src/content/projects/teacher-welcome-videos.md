@@ -6,8 +6,7 @@ year: "2026"
 order: 5
 cover: "/covers/teacher-welcome-videos.jpg"
 gallery: [{"src": "/img/look1.jpg", "alt": "Name caption over placeholder teacher footage", "caption": "Name caption that sizes itself to the text"}, {"src": "/img/look2.jpg", "alt": "Voice-over screen with animated bars", "caption": "Voice-over screen for staff not on camera"}, {"src": "/img/look3.jpg", "alt": "Generated YouTube thumbnail", "caption": "Thumbnail generated in Python"}]
-slides: [{"dir": "videos_case", "count": 10, "title": "Case study", "portrait": true}, {"dir": "videos_build", "count": 13, "title": "How we built it (technical)", "portrait": true}]
-files: [{"label": "Case study (PDF)", "href": "/files/teacher-welcome-videos-case-study.pdf"}, {"label": "How we built it (PDF)", "href": "/files/teacher-welcome-videos-how-we-built-it.pdf"}]
+slides: [{"dir": "videos_case", "count": 10, "title": "Case study", "portrait": true, "pdf": "/files/teacher-welcome-videos-case-study.pdf"}, {"dir": "videos_build", "count": 13, "title": "How we built it (technical)", "portrait": true, "pdf": "/files/teacher-welcome-videos-how-we-built-it.pdf"}]
 ---
 Each September, parents of new BHASVIC students receive a short video from each of their child's subject teachers. After the college rebrand in October 2026, I rebranded all 159 existing videos and added 13 new ones over five days, working with two AI coding agents (Claude and Codex).
 

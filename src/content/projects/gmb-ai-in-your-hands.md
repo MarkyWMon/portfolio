@@ -5,7 +5,7 @@ category: "training"
 year: "2026"
 order: 2
 cover: "/covers/gmb-ai-in-your-hands.jpg"
-slides: [{"dir": "gmb", "count": 43, "title": "AI in Your Hands: session slides"}]
+slides: [{"dir": "gmb", "count": 43, "title": "AI in Your Hands: session slides"}, {"dir": "gmb-handout", "count": 8, "title": "Participant handout", "portrait": true, "w": 1400, "h": 1980, "pdf": "/files/gmb/ai-in-your-hands-participant-handout.pdf"}, {"dir": "gmb-prompts", "count": 7, "title": "AI prompts for school support staff", "portrait": true, "w": 1400, "h": 1980, "pdf": "/files/gmb/ai-prompts-for-school-support-staff.pdf"}, {"dir": "gmb-card", "count": 1, "title": "Session summary card", "portrait": true, "w": 1400, "h": 1980, "pdf": "/files/gmb/ai-in-your-hands-summary-card.pdf"}]
 ---
 Online AI training sessions for education support staff, run for the GMB union in 2026.
 
