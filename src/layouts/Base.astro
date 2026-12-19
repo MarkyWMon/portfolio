@@ -3,6 +3,7 @@ import '../styles/global.css';
 interface Props { title: string; description?: string; image?: string; current?: string }
 const { title, description = 'Mark Monahan: AI strategy, data and digital leadership in education.', image = '/covers/student-ai-tutors.jpg', current } = Astro.props;
 const nav = [
+  { href: '/#sector', label: 'National' },
   { href: '/#work', label: 'Projects' },
   { href: '/#training', label: 'Training' },
   { href: '/#speaking', label: 'Speaking' },

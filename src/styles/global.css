@@ -79,3 +79,13 @@ footer.site a{color:#fff}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:24px}
 .principles .panel h2{font-size:20px}
+
+.hero .lead{font-size:20px;line-height:1.5;color:#fff}
+.national{margin-top:36px}
+.national h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--powder);margin:0 0 14px;font-weight:600}
+.national ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.national a{display:block;height:100%;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(185,203,226,.25);text-decoration:none;color:#fff}
+.national a:hover{background:rgba(255,255,255,.12)}
+.national b{display:block;font-size:15px;line-height:1.3}
+.national span{display:block;margin-top:4px;font-size:13.5px;color:var(--powder);line-height:1.4}
+@media (max-width:900px){.national ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
