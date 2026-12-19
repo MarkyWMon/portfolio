@@ -3,7 +3,7 @@ title: "SFCA AI Taskforce"
 summary: "Member of the Sixth Form Colleges Association's AI Taskforce, writing and speaking for the sector."
 category: "sector"
 year: "2024–present"
-order: 2
+order: 3
 cover: "/covers/sfca-ai-taskforce.jpg"
 ---
 
