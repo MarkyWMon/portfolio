@@ -1,0 +1,11 @@
+---
+const { p } = Astro.props;
+---
+<a class="card" href={`/projects/${p.id}/`}>
+  <img src={p.data.cover} alt="" loading="lazy" width="1600" height="900" />
+  <div class="body">
+    <h3>{p.data.title}</h3>
+    <p>{p.data.summary}</p>
+    <div class="year">{p.data.year}</div>
+  </div>
+</a>

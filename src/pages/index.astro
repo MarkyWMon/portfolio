@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { getCollection } from 'astro:content';
+import { sections } from '../data';
+const all = (await getCollection('projects')).filter((p) => !p.data.draft);
+const by = (c: string) => all.filter((p) => p.data.category === c).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Mark Monahan · Portfolio">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Mark Monahan</h1>
+      <p class="role">Vice Principal (Digital &amp; Communications), BHASVIC</p>
+      <p>I am responsible for AI, data, technology, cyber security, campus technology, communications and admissions at BHASVIC, one of the UK's highest-performing sixth form colleges, regularly in the top 5% nationally, with around 4,000 students. I have worked in education for nearly 30 years, 12 of them on senior leadership teams.</p>
+      <p>This portfolio covers the projects I have led or built, the AI training I deliver, and my conference sessions and writing.</p>
+      <div class="contact"><a href="mailto:mark@monahan.uk">mark@monahan.uk</a><a href="https://www.linkedin.com/in/markwmonahan">LinkedIn</a><a href="/career/">Career history</a></div>
+      <div class="stats">
+        <div class="stat"><b>~30</b><span>years in education</span></div>
+        <div class="stat"><b>12</b><span>years on senior leadership teams</span></div>
+        <div class="stat"><b>15</b><span>student AI tutors in use</span></div>
+        <div class="stat"><b>DfE</b><span>AI Guidance Advisory Board member</span></div>
+      </div>
+    </div>
+  </section>
+  {sections.map((s) => by(s.id).length > 0 && (
+    <section class="group" id={s.id}>
+      <div class="wrap">
+        <h2>{s.label}</h2>
+        <p class="intro">{s.intro}</p>
+        <div class="cards">{by(s.id).map((p) => <Card p={p} />)}</div>
+      </div>
+    </section>
+  ))}
+</Base>

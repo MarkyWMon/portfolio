@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+const roles = [
+  { when: 'Aug 2023 – present', title: 'Vice Principal (Digital & Communications)', org: 'BHASVIC (Brighton, Hove & Sussex Sixth Form College), Hove', text: "Member of the senior leadership team at one of the UK's highest-performing sixth form colleges, regularly in the top 5% nationally, with around 4,000 students. Reports to governors on digital, data and cyber assurance. Responsible for AI, data, technology, cyber security, campus technology, brand, communications and admissions.", current: true },
+  { when: 'Sep 2014 – Aug 2023', title: 'Assistant Principal, IT & Innovation, and Sixth Form', org: 'The Sir Robert Woodard Academy, Lancing', text: 'Led IT and innovation, including a site-wide infrastructure redevelopment and the move to the cloud, and led the academy and community remote-education response during COVID-19. Led the sixth form and all post-16 provision, careers and employer relationships, marketing and communications. Created the W6 sixth form brand and taught Digital Media.' },
+  { when: 'Sep 2007 – Aug 2014', title: 'Coordinator of Business, Media & ICT', org: 'Harris Academy Bermondsey, London', text: 'Also Subject Leader for Business Studies, Director of Academy Specialisms, Head of Vocational Education and Edexcel BTEC Quality Nominee. Taught television and radio production.' },
+  { when: 'Sep 1997 – Jul 2006', title: 'Director of Vocational Education, Business & Media, and Deputy Sixth Form', org: "John Kelly Girls' Technology College, London", text: 'Concurrently UK Pilot Programme Lead and teacher trainer for the Network for Teaching Entrepreneurship (2000–2005). Named UK Entrepreneurship Teacher of the Year.' },
+];
+---
+<Base title="Career · Mark Monahan" current="Career">
+  <section class="project-hero">
+    <div class="wrap">
+      <h1>Career</h1>
+      <p class="summary">Nearly 30 years in education, from classroom teaching to senior leadership.</p>
+    </div>
+  </section>
+  <div class="wrap" style="padding-top:40px">
+    <div class="timeline">
+      {roles.map((r) => (
+        <div class={`role-card${r.current ? ' current' : ''}`}>
+          <div class="when">{r.when}</div>
+          <div><h3>{r.title}</h3><div class="org">{r.org}</div><p>{r.text}</p></div>
+        </div>
+      ))}
+    </div>
+
+    <div class="two">
+      <div class="panel">
+        <h2>National and regional roles</h2>
+        <ul>
+          <li>Member of the DfE AI Guidance Advisory Board.</li>
+          <li>Contributed to the Open Innovation Team's 2024 project for the DfE on the safe use of generative AI in schools and colleges, which informed national training and guidance.</li>
+          <li>Member of the Sixth Form Colleges Association AI Taskforce.</li>
+          <li>Education representative on the Sussex LSIP Priority 2 Action Advisory Group.</li>
+          <li>Lead for AI collaboration across the S7 consortium of Sussex and Surrey colleges, and co-lead of a Cambridge-credentialled AI pedagogy programme with Hills Road Sixth Form College.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Speaking</h2>
+        <ul>
+          <li>AoC Conference, November 2026: "If you don't own your data, who will?"</li>
+          <li>SFCA Conference, June 2025: "From Curiosity to Capability: Why AI Fluency Matters"</li>
+          <li>Jisc: in-house academic AI agents</li>
+          <li>Silicon Brighton EVOLVE</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Education and training</h2>
+        <ul>
+          <li>Bachelor of Education, University of Melbourne, 1992–1996</li>
+          <li>Postgraduate Certificate of Education, 1996</li>
+          <li>CDI Certificate in Careers Leadership, 2020</li>
+          <li>Certified Entrepreneurship Teacher, NFTE, 2005</li>
+          <li>Asana project management, 2021</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Recognition</h2>
+        <ul>
+          <li>UK Entrepreneurship Teacher of the Year, Network for Teaching Entrepreneurship</li>
+          <li>Careers Excellence Awards 2019: Excellence in Partnership Working, Careers &amp; Enterprise Company</li>
+          <li>Thanked by HM Government's Open Innovation Team for input to DfE generative AI policy, 2024</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Earlier work at Woodard</h2>
+        <ul>
+          <li>Remote teaching from the first day of the COVID-19 closure, with guidance for staff and parents, and open evenings, options evenings, assemblies and parents' evenings moved online.</li>
+          <li>Moved email to the cloud in 2019, then planned and managed a three-year infrastructure and classroom technology programme.</li>
+          <li>Rebuilt careers provision with the local business community.</li>
+          <li>Created the W6 sixth form brand, followed by a prospectus redesign, website rebuild and open evening film.</li>
+          <li>A live Power BI attendance and behaviour dashboard on Snowflake and Arbor for heads of year.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Outside work</h2>
+        <ul>
+          <li>Reached B1 German in about eighteen months on Chatterbug. Since 2020 I have also tutored German speakers in English on the platform a few evenings a week.</li>
+          <li>Personal projects: a self-hosted multi-agent system with model routing and approval steps, an Astro website with automated GitHub deployment, and OCR of images into structured JSON.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,46 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string; image?: string; current?: string }
+const { title, description = 'Mark Monahan: AI strategy, data and digital leadership in education.', image = '/covers/student-ai-tutors.jpg', current } = Astro.props;
+const nav = [
+  { href: '/#work', label: 'Projects' },
+  { href: '/#training', label: 'Training' },
+  { href: '/#speaking', label: 'Speaking' },
+  { href: '/#writing', label: 'Writing' },
+  { href: '/career/', label: 'Career' },
+];
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={image} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Mark Monahan</a>
+      <nav class="main" aria-label="Main">
+        {nav.map((n) => <a href={n.href} aria-current={current === n.label ? 'page' : undefined}>{n.label}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main id="content"><slot /></main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Mark Monahan · Vice Principal (Digital &amp; Communications), BHASVIC · Brighton, UK</p>
+      <p><a href="mailto:mark@monahan.uk">mark@monahan.uk</a> · <a href="https://monahan.uk">monahan.uk</a> · <a href="https://www.linkedin.com/in/markwmonahan">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>

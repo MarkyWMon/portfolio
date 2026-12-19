@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { sections } from '../../data';
+export async function getStaticPaths() {
+  const all = (await getCollection('projects')).filter((p) => !p.data.draft);
+  return all.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const d = p.data;
+const section = sections.find((s) => s.id === d.category);
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<Base title={`${d.title} · Mark Monahan`} description={d.summary} image={d.cover} current={section?.label}>
+  <section class="project-hero">
+    <div class="wrap">
+      <div class="crumb"><a href={`/#${d.category}`}>← {section?.label}</a></div>
+      <h1>{d.title}</h1>
+      <div class="meta">{d.year}{d.role && ` · ${d.role}`}</div>
+      <p class="summary">{d.summary}</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="article">
+      <div>
+        <div class="prose"><Content /></div>
+        {d.gallery && (
+          <>
+            <h2>Images</h2>
+            <div class="gallery">
+              {d.gallery.map((g) => (
+                <figure><a href={g.src}><img src={g.src} alt={g.alt} loading="lazy" /></a>{g.caption && <figcaption>{g.caption}</figcaption>}</figure>
+              ))}
+            </div>
+          </>
+        )}
+        {d.slides && d.slides.map((s) => (
+          <div class="deck" data-deck>
+            <h3>{s.title}</h3>
+            <div class="strip" tabindex="0" aria-label={`${s.title}: ${s.count} slides. Scroll sideways to see them all.`}>
+              {Array.from({ length: s.count }, (_, i) => (
+                <img src={`/slides/${s.dir}/${pad(i + 1)}.jpg`} alt={`${s.title}, slide ${i + 1} of ${s.count}`} loading="lazy" width="1280" height="720" />
+              ))}
+            </div>
+            <div class="controls">
+              <button type="button" data-prev aria-label="Previous slide">←</button>
+              <button type="button" data-next aria-label="Next slide">→</button>
+              <span>{s.count} slides</span>
+            </div>
+          </div>
+        ))}
+      </div>
+      <aside class="side">
+        <img src={d.cover} alt="" width="1600" height="900" />
+        {d.files && (
+          <div class="files">
+            <h3>Downloads</h3>
+            {d.files.map((f) => <a href={f.href}>{f.label}</a>)}
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+  <script>
+    document.querySelectorAll('[data-deck]').forEach((deck) => {
+      const strip = deck.querySelector('.strip') as HTMLElement;
+      const step = () => (strip.querySelector('img') as HTMLElement).offsetWidth + 12;
+      deck.querySelector('[data-prev]')?.addEventListener('click', () => strip.scrollBy({ left: -step(), behavior: 'smooth' }));
+      deck.querySelector('[data-next]')?.addEventListener('click', () => strip.scrollBy({ left: step(), behavior: 'smooth' }));
+    });
+  </script>
+</Base>
