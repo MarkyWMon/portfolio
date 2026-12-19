@@ -1,5 +1,5 @@
 ---
-title: "SortingHat: Admissions and Course Allocation App"
+title: "SortingHat: AI-Built Admissions and Course Allocation App"
 summary: "A web app for modelling and allocating sixth form places across about 3,300 applicants and 51 courses, with no student personal data stored."
 category: "work"
 year: "2026"
@@ -8,7 +8,7 @@ cover: "/covers/sortinghat.jpg"
 ---
 Each year the college allocates places to about 3,300 Year 11 applicants across 51 courses and five timetable blocks, with limits on specialist rooms and different conversion rates from each feeder school. This was done in spreadsheets, which made it slow to test "what if" scenarios, hard to check fairness for applicants from schools outside the catchment, and open to timetable clashes and to personal data being copied around.
 
-SortingHat is a web app for modelling, running and exporting admissions offers and the staffing they need.
+SortingHat is a web app for modelling, running and exporting admissions offers and the staffing they need. I built it with Google Antigravity, an AI coding tool.
 
 ### What it does
 
@@ -19,7 +19,7 @@ SortingHat is a web app for modelling, running and exporting admissions offers a
 
 ### How it was built
 
-- Next.js and TypeScript, with SQLite for local use and Google Cloud Firestore in production, deployed from GitHub to Firebase App Hosting. Staff sign in with their Microsoft college accounts, with four levels of access.
+- Built with Google Antigravity, using Next.js and TypeScript, with SQLite for local use and Google Cloud Firestore in production, deployed from GitHub to Firebase App Hosting. Staff sign in with their Microsoft college accounts, with four levels of access.
 - No student personal data is stored: student references are replaced with anonymous keys when data is imported, and postcodes are cut to the district.
 - An external developer reviewed the code. All 12 findings were fixed and documented in a release, including making the lottery give the same result whatever order applicants are loaded in.
 - Covered by 34 unit and API tests and 8 end-to-end tests, with printable user guides, process diagrams and a changelog.

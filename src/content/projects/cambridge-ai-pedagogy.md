@@ -1,12 +1,12 @@
 ---
 title: "Generative AI for Specialist Educators: Cambridge AI Pedagogy Programme"
-summary: "Co-lead of a Cambridge-credentialled AI pedagogy course for teachers, trialled at three colleges."
+summary: "Co-lead of an AI pedagogy course for teachers, piloted at three colleges, with University of Cambridge certification planned."
 category: "training"
 year: "2026"
 order: 4
 cover: "/covers/cambridge-ai-pedagogy.jpg"
 ---
-Co-lead, with Hills Road Sixth Form College, of a Cambridge-credentialled AI pedagogy programme for teachers, "Generative AI for Specialist Educators", run with AIME Education.
+Co-lead, with Hills Road Sixth Form College, of an AI pedagogy programme for teachers, "Generative AI for Specialist Educators", run with AIME Education. The plan is for participants to gain University of Cambridge certification, which BHASVIC will fund for its teachers.
 
 ### How it started
 
