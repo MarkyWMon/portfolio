@@ -31,6 +31,12 @@ Before the programme, staff and students were already using AI: personal ChatGPT
 
 So the question was never whether to allow AI. It was whether the college would govern it. Ungoverned AI also tends to mirror ability rather than raise it. Confident students get more from it, while weaker students often stop after one prompt and copy what comes back.
 
+### Going it alone
+
+In September 2025 we met senior people at Microsoft, including its education team, to explore what was possible. Their plans at the time, a general Teach agent and cheaper Microsoft 365 Copilot licences, did not give us what we needed: subject-specific tutors, grounded in our own courses and governed by the college.
+
+So we decided to build our own. That decision also led to closer work with Hills Road Sixth Form College, which became our joint AI pedagogy programme with the University of Cambridge.
+
 ### Why Copilot Studio: the donkey, not the unicorn
 
 Most colleges cannot afford a custom AI platform, and we did not want to depend on one. We tested tools that did not fit, then chose Copilot Studio because it gave us what a college needs on licences we already had:
