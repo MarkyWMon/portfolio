@@ -14,7 +14,7 @@ links: [{"label": "Watch the Jisc session on YouTube", "href": "https://www.yout
 <div><b>1,362</b><span>students used a tutor, June to November 2026</span></div>
 <div><b>15</b><span>subject tutors, each with a teacher owner</span></div>
 <div><b>79</b><span>staff using the tutors</span></div>
-<div><b>50×</b><span>growth in use from August to October 2026</span></div>
+<div><b>1,051</b><span>students used a tutor more than briefly</span></div>
 </div>
 
 Usage figures are measured, from the Copilot Studio usage report for 5 June to 30 November 2026, and are shown as totals only.
@@ -117,8 +117,7 @@ Over the two days of interviews, 150 staff had more than 300 conversations with 
 ### Rollout and use
 
 <div class="chart">
-<h4>Credits used per month, all tutors</h4>
-<div class="bar"><span>Aug</span><i style="width:2%"></i><em>674</em></div>
+<h4>Credits used per month in term, all tutors</h4>
 <div class="bar"><span>Sep</span><i style="width:51%"></i><em>16,799</em></div>
 <div class="bar"><span>Oct</span><i style="width:100%"></i><em>32,980</em></div>
 <div class="bar"><span>Nov</span><i style="width:85%"></i><em>27,900</em></div>
@@ -140,7 +139,7 @@ Over the two days of interviews, 150 staff had more than 300 conversations with 
 </div>
 
 - 1,362 students used at least one tutor, and 1,051 used one more than briefly. 224 used tutors in two or three subjects.
-- Use grew about 50 times from August to October as the tutors reached students in September.
+- Use built up through the autumn term as the tutors reached students from September, and peaked in October.
 - About 61% of use came through Microsoft Teams and 37% through Microsoft 365 Copilot.
 - Use is uneven: the median student used 12 credits and the mean was 50, so a group of heavy users does a lot of the work.
 
