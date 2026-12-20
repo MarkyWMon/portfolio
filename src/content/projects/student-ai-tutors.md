@@ -35,7 +35,7 @@ So the question was never whether to allow AI. It was whether the college would 
 
 In September 2025 we met senior people at Microsoft, including its education team, to explore what was possible. Their plans at the time, a general Teach agent and cheaper Microsoft 365 Copilot licences, did not give us what we needed: subject-specific tutors, grounded in our own courses and governed by the college.
 
-So we decided to build our own. That decision also led to closer work with Hills Road Sixth Form College, which became our joint AI pedagogy programme with the University of Cambridge.
+So we decided to build our own. That decision also led to closer work with Hills Road Sixth Form College, which grew into our joint AI pedagogy programme for teachers, with University of Cambridge certification planned.
 
 ### Why Copilot Studio: the donkey, not the unicorn
 
