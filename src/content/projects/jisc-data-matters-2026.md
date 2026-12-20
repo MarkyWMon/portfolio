@@ -4,7 +4,7 @@ summary: "Invited panel speaker at Jisc's national data conference, on a strateg
 category: "speaking"
 year: "January 2026"
 date: "21 January 2026"
-order: 4
+order: 5
 cover: "/covers/jisc-data-matters-2026.jpg"
 ---
 An invited panel session at Jisc's national Data Matters 2026 conference, held at The Rep in Birmingham on 21 January 2026.

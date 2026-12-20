@@ -4,7 +4,7 @@ summary: "A Jisc session on how BHASVIC built governed AI tutoring agents with t
 category: "speaking"
 year: "2026"
 date: "June 2026"
-order: 1
+order: 3
 cover: "/covers/build-your-own-donkey.jpg"
 video: {"id": "p52j1AcTFz4", "title": "Jisc AI in FE Community Session: BHASVIC, Mark Monahan, June 2026", "embed": false}
 links: [{"label": "Watch on YouTube (Jisc)", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}]

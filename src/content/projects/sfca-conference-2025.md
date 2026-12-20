@@ -4,7 +4,7 @@ summary: "A session at the Sixth Form Colleges Association conference on develop
 category: "speaking"
 year: "June 2025"
 date: "19 June 2025"
-order: 1
+order: 6
 cover: "/covers/sfca-conference-2025.jpg"
 slides: [{"dir": "beyond", "count": 26, "title": "Beyond the Hype: Building Confident, Future-Proof AI Practice in Colleges"}, {"dir": "sfca-worksheet", "count": 2, "title": "AI tool comparison worksheet (session resource)", "w": 1400, "h": 990, "pdf": "/files/sfca/ai-tool-comparison-worksheet.pdf"}]
 ---

@@ -4,7 +4,7 @@ summary: "Speaker at Silicon Brighton's EVOLVE 26, in the session \"Future Skill
 category: "speaking"
 year: "2026"
 date: "2026"
-order: 5
+order: 4
 cover: "/covers/silicon-brighton-evolve-2026.jpg"
 video: {"id": "UBrghDEygP4", "title": "Future Skills After AI, EVOLVE 26, Silicon Brighton"}
 links: [{"label": "Watch on YouTube (Silicon Brighton)", "href": "https://www.youtube.com/watch?v=UBrghDEygP4"}]

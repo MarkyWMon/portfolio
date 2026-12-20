@@ -4,7 +4,7 @@ summary: "A talk for higher education colleagues on how staff and students in a 
 category: "speaking"
 year: "2025"
 date: "2025"
-order: 3
+order: 7
 cover: "/covers/ai-in-sixth-form-he.jpg"
 slides: [{"dir": "he", "count": 19, "title": "AI in Sixth Form: Insights for Higher Education"}]
 ---
