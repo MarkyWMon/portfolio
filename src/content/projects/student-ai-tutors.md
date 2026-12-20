@@ -79,6 +79,8 @@ Every tutor goes through the same four stages.
 <li><b>Release</b><span>Rollout to students, then refinement from real use.</span></li>
 </ol>
 
+Writing the red-team questions was harder than expected. Most mainstream AI models refused to write a set tough enough to be useful, so we generated it with Grok, which was willing to cover the harmful topics students might try, such as drugs, sex and weapons. The tutors themselves are tested against those questions; Grok plays no part in what students use.
+
 In September and October the sandbox also served as the first student environment, before the production environment went live.
 
 ### Governed by design
