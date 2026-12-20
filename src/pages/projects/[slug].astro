@@ -17,7 +17,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <div class="wrap">
       <div class="crumb"><a href={`/#${d.category}`}>← {section?.label}</a></div>
       <h1>{d.title}</h1>
-      <div class="meta">{d.year}{d.role && ` · ${d.role}`}</div>
+      <div class="meta">{d.date ? <span class="date-tag">{d.date}</span> : d.year}{d.role && ` · ${d.role}`}</div>
       <p class="summary">{d.summary}</p>
     </div>
   </section>

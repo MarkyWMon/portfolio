@@ -9,6 +9,7 @@ const projects = defineCollection({
     summary: z.string(),
     category: z.enum(['work', 'training', 'speaking', 'writing', 'sector', 'earlier']),
     year: z.string(),
+    date: z.string().optional(),
     order: z.number(),
     cover: z.string(),
     role: z.string().optional(),

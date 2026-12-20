@@ -3,6 +3,7 @@ title: "AoC Conference 2026: If You Don't Own Your Data, Who Will?"
 summary: "A leadership breakout session at the Association of Colleges conference on starting data work from the question."
 category: "speaking"
 year: "November 2026"
+date: "10 November 2026"
 order: 2
 cover: "/covers/aoc-conference-2026.jpg"
 links: [{"label": "Jisc case study: data transformation at BHASVIC", "href": "https://www.jisc.ac.uk/case-studies/from-understanding-to-change-data-transformation-at-bhasvic"}]

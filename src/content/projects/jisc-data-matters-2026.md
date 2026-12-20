@@ -3,6 +3,7 @@ title: "Jisc Data Matters 2026: Redesigning Data Services in FE"
 summary: "Invited panel speaker at Jisc's national data conference, on a strategic approach to redesigning data services in further education."
 category: "speaking"
 year: "January 2026"
+date: "21 January 2026"
 order: 4
 cover: "/covers/jisc-data-matters-2026.jpg"
 ---
