@@ -22,3 +22,9 @@ A talk at the University of Brighton on 16 September 2025, for higher education 
 - AI tends to mirror ability rather than raise attainment.
 - Prompting is becoming an academic literacy: stronger students refine their prompts; less confident students stop after one.
 - AI can act as an accessibility support, for example for ESOL students.
+
+### Feedback
+
+> "Thank you for your help today, your talk was excellent and was very well received."
+>
+> Associate dean, University of Brighton

@@ -1,5 +1,5 @@
 ---
-title: "Real MIS Senior Leadership Conference 2026: Data Maturity"
+title: "Real MIS Senior Leadership Conference 2026: If You Don't Own Your Data, Who Will?"
 summary: "A talk for senior data leaders and MIS managers on what BHASVIC learned from its data maturity work, and what data teams should expect from their leaders."
 category: "speaking"
 year: "December 2026"
