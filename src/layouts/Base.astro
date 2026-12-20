@@ -38,6 +38,16 @@ const nav = [
     </div>
   </header>
   <main id="content"><slot /></main>
+  <script is:inline>
+    (() => {
+      const h1 = document.querySelector('.hero h1'), head = document.querySelector('header.site');
+      if (!h1 || !head) return;
+      const check = () => head.classList.toggle('brand-hidden', h1.getBoundingClientRect().bottom > head.offsetHeight);
+      check();
+      addEventListener('scroll', check, { passive: true });
+      addEventListener('resize', check);
+    })();
+  </script>
   <footer class="site">
     <div class="wrap">
       <p>Mark Monahan · Vice Principal (Digital &amp; Communications), BHASVIC · Brighton, UK</p>
