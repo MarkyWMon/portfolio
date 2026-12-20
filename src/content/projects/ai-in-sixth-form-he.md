@@ -3,12 +3,12 @@ title: "AI in Sixth Form: Insights for Higher Education"
 summary: "A talk for higher education colleagues on how staff and students in a sixth form college are using AI."
 category: "speaking"
 year: "2025"
-date: "2025"
-order: 7
+date: "16 September 2025"
+order: 6
 cover: "/covers/ai-in-sixth-form-he.jpg"
 slides: [{"dir": "he", "count": 19, "title": "AI in Sixth Form: Insights for Higher Education"}]
 ---
-A talk for higher education colleagues on what BHASVIC has seen in staff and student use of AI, and what it means for universities.
+A talk at the University of Brighton on 16 September 2025, for higher education colleagues, on what BHASVIC has seen in staff and student use of AI, and what it means for universities.
 
 ### It covered
 
