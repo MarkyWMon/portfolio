@@ -81,6 +81,8 @@ Every tutor goes through the same four stages.
 
 Writing the red-team questions was harder than expected. Most mainstream AI models refused to write a set tough enough to be useful, so we generated it with Grok, which was willing to cover the harmful topics students might try, such as drugs, sex and weapons. The tutors themselves are tested against those questions; Grok plays no part in what students use.
 
+The testing itself changed as we went. At first a member of staff typed each question into Copilot Studio's evaluation page by hand. We then moved to a spreadsheet of questions uploaded in one go, run alongside Copilot Studio's standard evaluation checks. Now we start a run, come back later and review which questions passed, which failed, and which the tutor correctly refused.
+
 In September and October the sandbox also served as the first student environment, before the production environment went live.
 
 ### Governed by design
