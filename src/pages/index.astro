@@ -69,15 +69,19 @@ const steps = [
           <a class="btn ghost" href="/approach/">How I approach AI</a>
         </div>
       </div>
-      <img class="portrait" src="/img/mark.jpg" alt="Mark Monahan" width="800" height="960" />
+      <figure class="hero-photo">
+        <img src="/img/real-mis-presenting.jpg" alt="Mark Monahan presenting a diagram of governed data operations on a large screen" width="1200" height="1600" fetchpriority="high" />
+        <figcaption>Presenting at the Real MIS Senior Leadership Conference, December 2026</figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="scale" aria-label="Scale and reach">
     <div class="wrap figures">
-      {[facts.tutors, facts.tutorStudents, facts.collegeSize].map((f) => (
-        <div class="figure"><b>{f.value}</b><span>{f.label}</span>{f.period !== '2026' && f.period !== 'December 2026' && <small>{f.period}</small>}</div>
+      {[facts.tutors, facts.tutorStudents].map((f) => (
+        <div class="figure"><b>{f.value}</b><span>{f.label}</span>{f.period !== 'December 2026' && <small>{f.period}</small>}</div>
       ))}
+      <div class="figure"><b>{national.length}</b><span>national and regional roles on AI, education and skills</span><small>2024 to now</small></div>
     </div>
   </section>
 
@@ -91,7 +95,16 @@ const steps = [
           <p class="source">{facts.tutorStudents.value} {facts.tutorStudents.label}, {facts.tutorStudents.period}. Source: {facts.tutorStudents.source}.</p>
           <a class="btn primary" href="/projects/student-ai-tutors/">Read the case study</a>
         </div>
-        <ol class="flow" aria-label="How a tutor gets built">
+        <div>
+        <figure class="feature-photo">
+          <img src="/img/real-mis-room.jpg" alt="Conference audience at round tables watching a talk" width="1600" height="1507" loading="lazy" />
+          <figcaption>Real MIS Senior Leadership Conference, December 2026</figcaption>
+        </figure>
+        </div>
+      </div>
+      <h3 class="small-h" style="margin-top:56px">How a tutor gets built</h3>
+      <div>
+        <ol class="flow flow-row" aria-label="How a tutor gets built">
           {steps.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}
         </ol>
       </div>
@@ -154,6 +167,12 @@ const steps = [
   <section class="block" id="speaking">
     <div class="wrap">
       <h2>Speaking, training and writing</h2>
+      <div class="strip" aria-label="Slides from recent talks">
+        <a href="/projects/aoc-conference-2026/"><figure><img src="/slides/aoc5/02.jpg" alt="Slide: Welcome to data governance" width="1600" height="900" loading="lazy" /><figcaption>AoC annual conference, November 2026</figcaption></figure></a>
+        <a href="/projects/aoc-conference-2026/"><figure><img src="/slides/aoc5/05.jpg" alt="Slide: Happy to help. Nothing strategic got done." width="1600" height="900" loading="lazy" /><figcaption>If you don’t own your data, who will?</figcaption></figure></a>
+        <a href="/projects/real-mis-2026/"><figure><img src="/slides/aoc5/15.jpg" alt="Slide: We would never run finance like this" width="1600" height="900" loading="lazy" /><figcaption>Real MIS Senior Leadership Conference, December 2026</figcaption></figure></a>
+      </div>
+      <div style="height:48px"></div>
       <div class="trio">
         <div class="tri">
           <span class="kicker">Recorded talk</span>
