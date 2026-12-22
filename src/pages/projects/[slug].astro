@@ -138,7 +138,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <p class="lb-cap"></p>
   </dialog>
   <script>
-    { const b = document.getElementById('back-to-work'); const q = sessionStorage.getItem('workQuery'); if (b && q) b.href = '/work/?' + q; }
+    try { const b = document.getElementById('back-to-work'); const q = sessionStorage.getItem('workQuery'); if (b && q) b.href = b.getAttribute('href') + '?' + q; } catch {}
     const dlg = document.querySelector('dialog.lightbox') as HTMLDialogElement;
     const lbImg = dlg.querySelector('.lb-img') as HTMLImageElement;
     const lbCap = dlg.querySelector('.lb-cap') as HTMLElement;

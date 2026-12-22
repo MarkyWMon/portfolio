@@ -85,8 +85,7 @@ const label = (id: string) => sections.find((s) => s.id === id)?.label ?? id;
         if (filter !== 'all') u.set('filter', filter);
         if (term) u.set('q', q.value.trim());
         const s = u.toString();
-        history.replaceState(null, '', s ? `/work/?${s}` : '/work/');
-        sessionStorage.setItem('workQuery', s);
+        try { history.replaceState(null, '', s ? `?${s}` : location.pathname); sessionStorage.setItem('workQuery', s); } catch {}
       }
     }
     chips.forEach((c) => c.addEventListener('click', (e) => {
@@ -100,6 +99,6 @@ const label = (id: string) => sections.find((s) => s.id === id)?.label ?? id;
     reset.addEventListener('click', clear);
     document.getElementById('reset2')!.addEventListener('click', clear);
     apply(false);
-    sessionStorage.setItem('workQuery', location.search.replace(/^\?/, ''));
+    try { sessionStorage.setItem('workQuery', location.search.replace(/^\?/, '')); } catch {}
   </script>
 </Base>
