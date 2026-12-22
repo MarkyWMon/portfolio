@@ -2,6 +2,7 @@
 title: "BHASVIC AI Live Captions"
 summary: "A web app I built for live transcription, translation and summaries at college events."
 category: "work"
+tags: ["ai"]
 year: "2026"
 order: 8
 cover: "/covers/live-captions.jpg"

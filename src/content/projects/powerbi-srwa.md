@@ -2,6 +2,7 @@
 title: "Attendance and Behaviour Dashboard"
 summary: "A live Power BI dashboard for heads of year at The Sir Robert Woodard Academy."
 category: "earlier"
+tags: ["data"]
 year: "2022"
 order: 6
 cover: "/covers/powerbi-srwa.jpg"

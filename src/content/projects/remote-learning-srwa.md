@@ -2,6 +2,7 @@
 title: "COVID-19 Remote Learning"
 summary: "Remote teaching from the first day of closure, online events, and a remote learning analytics tool."
 category: "earlier"
+tags: ["education", "leadership"]
 year: "2020–2021"
 order: 3
 cover: "/covers/remote-learning-srwa.jpg"

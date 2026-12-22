@@ -2,6 +2,7 @@
 title: "Teacher Welcome Videos 2026: AI-Assisted Production"
 summary: "172 short teacher videos for parents, rebranded, captioned and published in five days using scripts and AI coding agents."
 category: "work"
+tags: ["communications", "ai"]
 year: "2026"
 order: 5
 cover: "/covers/teacher-welcome-videos.jpg"

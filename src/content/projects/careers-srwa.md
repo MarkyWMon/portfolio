@@ -2,6 +2,7 @@
 title: "Careers Programme at Woodard"
 summary: "Rebuilding careers education with the local business community."
 category: "earlier"
+tags: ["education"]
 year: "2015–2023"
 order: 4
 cover: "/covers/careers-srwa.jpg"

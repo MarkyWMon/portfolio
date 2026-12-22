@@ -2,6 +2,7 @@
 title: "SFCA: AI Impact on Pedagogy"
 summary: "Co-written chapter on practical, time-saving uses of AI for sixth form teachers."
 category: "writing"
+tags: ["ai", "education"]
 year: "2024"
 order: 2
 cover: "/covers/sfca-ai-impact-on-pedagogy.jpg"

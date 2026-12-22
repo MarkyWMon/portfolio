@@ -2,6 +2,7 @@
 title: "UK Government Open Innovation Team: Generative AI in Schools and Colleges"
 summary: "Expert interview for a government research project on the safe adoption of generative AI in schools and colleges. The report informed the DfE's approach to AI training and guidance."
 category: "sector"
+tags: ["ai"]
 year: "2024"
 order: 2
 cover: "/covers/open-innovation-team.jpg"

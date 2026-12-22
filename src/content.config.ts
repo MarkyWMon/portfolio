@@ -9,6 +9,9 @@ const projects = defineCollection({
     summary: z.string(),
     category: z.enum(['work', 'training', 'speaking', 'writing', 'sector', 'earlier']),
     year: z.string(),
+    tags: z.array(z.enum(['ai', 'data', 'leadership', 'education', 'communications'])).default([]),
+    status: z.string().optional(),
+    tech: z.string().optional(),
     date: z.string().optional(),
     order: z.number(),
     cover: z.string(),
@@ -20,6 +23,7 @@ const projects = defineCollection({
     links: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
     video: z.object({ id: z.string(), title: z.string(), embed: z.boolean().optional() }).optional(),
     draft: z.boolean().optional(),
+    videoBelow: z.boolean().optional(),
   }),
 });
 

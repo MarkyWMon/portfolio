@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { filters, sections } from '../data';
+
+const all = (await getCollection('projects'))
+  .filter((p) => !p.data.draft)
+  .sort((a, b) => {
+    const ca = sections.findIndex((s) => s.id === a.data.category);
+    const cb = sections.findIndex((s) => s.id === b.data.category);
+    return ca - cb || a.data.order - b.data.order;
+  });
+const label = (id: string) => sections.find((s) => s.id === id)?.label ?? id;
+---
+<Base title="All work · Mark Monahan" description="Projects, national roles, talks, training and writing by Mark Monahan." current="Work">
+  <section class="project-hero">
+    <div class="wrap">
+      <h1>All work</h1>
+      <p class="summary">Projects I have led or built, national and sector roles, talks, training and writing.</p>
+    </div>
+  </section>
+  <div class="wrap archive">
+    <form class="filters" id="filters" action="/work/" method="get" role="search" aria-label="Filter work">
+      <div class="chips" role="group" aria-label="Show">
+        {filters.map((f) => (
+          <a class="chip" href={f.id === 'all' ? '/work/' : `/work/?filter=${f.id}`} data-filter={f.id}>{f.label}</a>
+        ))}
+      </div>
+      <div class="search-row">
+        <label for="q" class="visually-hidden">Search work</label>
+        <input id="q" name="q" type="search" placeholder="Search by title or topic" autocomplete="off" />
+        <p class="count" id="count" aria-live="polite">{all.length} items</p>
+        <button type="button" class="reset" id="reset" hidden>Reset</button>
+      </div>
+    </form>
+
+    <ul class="archive-list" id="list">
+      {all.map((p) => (
+        <li data-cat={p.data.category} data-tags={p.data.tags.join(' ')} data-text={`${p.data.title} ${p.data.summary} ${p.data.role ?? ''}`.toLowerCase()}>
+          <a href={`/projects/${p.id}/`}>
+            <img src={p.data.cover} alt="" width="1600" height="900" loading="lazy" />
+            <div>
+              <span class="kicker">{label(p.data.category)}</span>
+              <h2>{p.data.title}</h2>
+              <p>{p.data.summary}</p>
+              <span class="when">{p.data.date ?? p.data.year}{p.data.role && ` · ${p.data.role}`}</span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="empty" id="empty" hidden>Nothing matches. <button type="button" class="linkish" id="reset2">Show all work</button></p>
+  </div>
+
+  <script>
+    const list = document.getElementById('list')!;
+    const items = Array.from(list.querySelectorAll('li')) as HTMLElement[];
+    const chips = Array.from(document.querySelectorAll('.chip')) as HTMLAnchorElement[];
+    const q = document.getElementById('q') as HTMLInputElement;
+    const count = document.getElementById('count')!;
+    const reset = document.getElementById('reset') as HTMLButtonElement;
+    const empty = document.getElementById('empty')!;
+    const form = document.getElementById('filters') as HTMLFormElement;
+    const params = new URLSearchParams(location.search);
+    let filter = params.get('filter') || 'all';
+    q.value = params.get('q') || '';
+
+    function apply(push = true) {
+      const term = q.value.trim().toLowerCase();
+      let n = 0;
+      for (const li of items) {
+        const okF = filter === 'all' || li.dataset.cat === filter || (li.dataset.tags || '').split(' ').includes(filter);
+        const okQ = !term || (li.dataset.text || '').includes(term);
+        const show = okF && okQ;
+        li.hidden = !show;
+        if (show) n++;
+      }
+      chips.forEach((c) => c.setAttribute('aria-current', c.dataset.filter === filter ? 'true' : 'false'));
+      count.textContent = n === 1 ? '1 item' : `${n} items`;
+      const active = filter !== 'all' || term !== '';
+      reset.hidden = !active;
+      empty.hidden = n !== 0;
+      if (push) {
+        const u = new URLSearchParams();
+        if (filter !== 'all') u.set('filter', filter);
+        if (term) u.set('q', q.value.trim());
+        const s = u.toString();
+        history.replaceState(null, '', s ? `/work/?${s}` : '/work/');
+        sessionStorage.setItem('workQuery', s);
+      }
+    }
+    chips.forEach((c) => c.addEventListener('click', (e) => {
+      e.preventDefault();
+      filter = c.dataset.filter || 'all';
+      apply();
+    }));
+    q.addEventListener('input', () => apply());
+    form.addEventListener('submit', (e) => { e.preventDefault(); apply(); });
+    const clear = () => { filter = 'all'; q.value = ''; apply(); q.focus(); };
+    reset.addEventListener('click', clear);
+    document.getElementById('reset2')!.addEventListener('click', clear);
+    apply(false);
+    sessionStorage.setItem('workQuery', location.search.replace(/^\?/, ''));
+  </script>
+</Base>

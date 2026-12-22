@@ -2,6 +2,7 @@
 title: "AI in Education CFO and COO Panel"
 summary: "Member of a cross-sector panel of education finance and operations leaders discussing AI as an organisational issue."
 category: "sector"
+tags: ["ai", "leadership"]
 year: "2024–2026"
 order: 4
 cover: "/covers/cfo-coo-ai-panel.jpg"

@@ -2,6 +2,7 @@
 title: "Marketing and Communications at Woodard"
 summary: "Rebuilding the academy's website, prospectus, parent communications and social media."
 category: "earlier"
+tags: ["communications"]
 year: "2016–2023"
 order: 2
 cover: "/covers/marketing-communications-srwa.jpg"

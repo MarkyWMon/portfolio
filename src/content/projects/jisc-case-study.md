@@ -2,6 +2,7 @@
 title: "Jisc Case Study: Data Transformation at BHASVIC"
 summary: "Jisc's published case study on its work with BHASVIC's senior leadership team on data as an organisational capability."
 category: "writing"
+tags: ["data"]
 year: "September 2026"
 order: 3
 cover: "/covers/jisc-case-study.jpg"

@@ -2,6 +2,7 @@
 title: "IT Infrastructure Programme at Woodard"
 summary: "Planning and managing a three-year IT infrastructure and classroom technology programme."
 category: "earlier"
+tags: ["leadership"]
 year: "2019–2022"
 order: 5
 cover: "/covers/it-programme-srwa.jpg"

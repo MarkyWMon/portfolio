@@ -2,6 +2,7 @@
 title: "DfE AI Guidance Advisory Board and Policy Work"
 summary: "Former member of the Department for Education's AI Guidance Advisory Board, and a contributor to government research on generative AI in 2024."
 category: "sector"
+tags: ["ai", "leadership"]
 year: "2024–2026"
 order: 1
 cover: "/covers/dfe-ai-advisory.jpg"

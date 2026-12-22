@@ -2,6 +2,7 @@
 title: "Silicon Brighton EVOLVE 26: Future Skills After AI"
 summary: "Speaker at Silicon Brighton's EVOLVE 26, in the session \"Future Skills After AI\"."
 category: "speaking"
+tags: ["ai", "education"]
 year: "2026"
 date: "26 June 2026"
 order: 3

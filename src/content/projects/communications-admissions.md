@@ -2,6 +2,7 @@
 title: "Communications and Admissions"
 summary: "Leading the college's communications, marketing and admissions, including partner schools, events and the website."
 category: "work"
+tags: ["communications"]
 year: "2023–present"
 order: 11
 cover: "/covers/communications-admissions.jpg"

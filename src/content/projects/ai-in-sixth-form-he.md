@@ -2,6 +2,7 @@
 title: "AI in Sixth Form: Insights for Higher Education"
 summary: "A talk for higher education colleagues on how staff and students in a sixth form college are using AI."
 category: "speaking"
+tags: ["ai", "education"]
 year: "2025"
 date: "16 September 2025"
 order: 6

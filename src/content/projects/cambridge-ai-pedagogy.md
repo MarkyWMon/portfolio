@@ -2,6 +2,7 @@
 title: "Generative AI for Specialist Educators: Cambridge AI Pedagogy Programme"
 summary: "Co-lead of an AI pedagogy course for teachers, piloted at three colleges, with University of Cambridge certification planned."
 category: "training"
+tags: ["ai", "education"]
 year: "2026"
 order: 4
 cover: "/covers/cambridge-ai-pedagogy.jpg"

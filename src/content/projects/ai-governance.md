@@ -2,6 +2,7 @@
 title: "AI Governance, Policy and Procurement"
 summary: "AI policy, data protection impact assessments, digital strategy, cyber governance and procurement at BHASVIC."
 category: "work"
+tags: ["ai", "leadership"]
 year: "2023–present"
 order: 7
 cover: "/covers/ai-governance.jpg"

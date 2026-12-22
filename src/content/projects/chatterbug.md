@@ -2,6 +2,7 @@
 title: "Learning German and Teaching English with Chatterbug"
 summary: "Reaching B1 German online, tutoring German speakers in English, and developing content for Chatterbug."
 category: "earlier"
+tags: ["education"]
 year: "2019–present"
 order: 8
 cover: "/covers/chatterbug.jpg"

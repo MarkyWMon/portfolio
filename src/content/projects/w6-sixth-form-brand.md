@@ -2,6 +2,7 @@
 title: "W6 Sixth Form Brand"
 summary: "Creating a new name and brand for the sixth form at The Sir Robert Woodard Academy."
 category: "earlier"
+tags: ["communications"]
 year: "2017–2020"
 order: 1
 cover: "/covers/w6-sixth-form-brand.jpg"

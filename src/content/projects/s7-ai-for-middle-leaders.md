@@ -2,6 +2,7 @@
 title: "S7 Consortium: AI for Middle Leaders"
 summary: "Workshops for middle leaders across the S7 consortium of Sussex and Surrey sixth form colleges."
 category: "training"
+tags: ["ai", "leadership"]
 year: "2025–2026"
 date: "1 April 2025 and 24 March 2026"
 order: 3

@@ -2,6 +2,7 @@
 title: "SFCA Conference 2025: From Curiosity to Capability, Why AI Fluency Matters"
 summary: "A session at the Sixth Form Colleges Association conference on developing staff AI skills."
 category: "speaking"
+tags: ["ai", "education"]
 year: "June 2025"
 date: "19 June 2025"
 order: 7

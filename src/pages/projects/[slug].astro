@@ -12,10 +12,10 @@ const d = p.data;
 const section = sections.find((s) => s.id === d.category);
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
-<Base title={`${d.title} · Mark Monahan`} description={d.summary} image={d.cover} current={section?.label}>
+<Base title={`${d.title} · Mark Monahan`} description={d.summary} image={d.cover} current="Work">
   <section class="project-hero">
     <div class="wrap">
-      <div class="crumb"><a href={`/#${d.category}`}>← {section?.label}</a></div>
+      <div class="crumb"><a href="/work/" id="back-to-work">← All work</a><span class="crumb-cat"> · {section?.label}</span></div>
       <h1>{d.title}</h1>
       <div class="meta">{d.date ? <span class="date-tag">{d.date}</span> : d.year}{d.role && ` · ${d.role}`}</div>
       <p class="summary">{d.summary}</p>
@@ -24,6 +24,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
   <div class="wrap">
     <div class="article">
       <div>
+        {!d.videoBelow && (<Fragment>
         {d.video && d.video.embed === false && (
           <a class="video video-link" href={`https://www.youtube.com/watch?v=${d.video.id}`} target="_blank" rel="noopener">
             <img src={`https://i.ytimg.com/vi/${d.video.id}/hqdefault.jpg`} alt="" width="480" height="360" onerror="this.remove()" />
@@ -36,7 +37,23 @@ const pad = (n: number) => String(n).padStart(2, '0');
             <iframe src={`https://www.youtube-nocookie.com/embed/${d.video.id}`} title={d.video.title} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
         )}
+        </Fragment>)}
         <div class="prose"><Content /></div>
+        {d.videoBelow && d.video && (<Fragment>
+          <h2 class="video-h">Watch the talk</h2>
+        {d.video && d.video.embed === false && (
+          <a class="video video-link" href={`https://www.youtube.com/watch?v=${d.video.id}`} target="_blank" rel="noopener">
+            <img src={`https://i.ytimg.com/vi/${d.video.id}/hqdefault.jpg`} alt="" width="480" height="360" onerror="this.remove()" />
+            <span class="play" aria-hidden="true">▶</span>
+            <span class="vl-cap"><b>{d.video.title}</b><span>Plays on YouTube</span></span>
+          </a>
+        )}
+        {d.video && d.video.embed !== false && (
+          <div class="video">
+            <iframe src={`https://www.youtube-nocookie.com/embed/${d.video.id}`} title={d.video.title} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        )}
+        </Fragment>)}
         {d.gallery && (
           <>
             <h2>Images</h2>
@@ -89,10 +106,17 @@ const pad = (n: number) => String(n).padStart(2, '0');
       </div>
       <aside class="side">
         <img src={d.cover} alt="" width="1600" height="900" />
+        {(d.role || d.status || d.tech) && (
+          <dl class="facts">
+            {d.role && <><dt>My role</dt><dd>{d.role}</dd></>}
+            {d.status && <><dt>Status</dt><dd>{d.status}</dd></>}
+            {d.tech && <><dt>Built with</dt><dd>{d.tech}</dd></>}
+          </dl>
+        )}
         {d.links && (
           <div class="files">
             <h3>Links</h3>
-            {d.links.map((l) => <a href={l.href} rel="noopener">{l.label} ↗</a>)}
+            {d.links.map((l) => <a href={l.href} rel="noopener">{l.label}{l.href.startsWith("http") ? " ↗" : " →"}</a>)}
           </div>
         )}
         {d.files && (
@@ -114,6 +138,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <p class="lb-cap"></p>
   </dialog>
   <script>
+    { const b = document.getElementById('back-to-work'); const q = sessionStorage.getItem('workQuery'); if (b && q) b.href = '/work/?' + q; }
     const dlg = document.querySelector('dialog.lightbox') as HTMLDialogElement;
     const lbImg = dlg.querySelector('.lb-img') as HTMLImageElement;
     const lbCap = dlg.querySelector('.lb-cap') as HTMLElement;

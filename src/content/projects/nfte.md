@@ -2,6 +2,7 @@
 title: "Network for Teaching Entrepreneurship"
 summary: "UK pilot programme lead and teacher trainer, and UK Entrepreneurship Teacher of the Year."
 category: "earlier"
+tags: ["education"]
 year: "2000–2005"
 order: 7
 cover: "/covers/nfte.jpg"

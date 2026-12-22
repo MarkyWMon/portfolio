@@ -2,6 +2,7 @@
 title: "Build Your Own Donkey: Governed AI Agents in a College"
 summary: "A Jisc session on how BHASVIC built governed AI tutoring agents with the tools it already had, instead of buying an expensive platform."
 category: "speaking"
+tags: ["ai"]
 year: "2026"
 date: "16 June 2026"
 order: 4

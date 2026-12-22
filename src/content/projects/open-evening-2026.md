@@ -2,6 +2,7 @@
 title: "Open Evening 2026: AI-Assisted Stage and Films"
 summary: "Moving the open evening talk from a lectern to a seated conversation, with AI tools used to plan the stage and produce the films."
 category: "work"
+tags: ["communications", "ai"]
 year: "2026"
 order: 6
 cover: "/covers/open-evening-2026.jpg"

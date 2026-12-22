@@ -2,6 +2,7 @@
 title: "BHASVIC Whole-Staff AI Training"
 summary: "AI training for all BHASVIC staff: INSET and role-specific sessions."
 category: "training"
+tags: ["ai", "education"]
 year: "2024–present"
 order: 1
 cover: "/covers/whole-staff-ai-training.jpg"

@@ -2,6 +2,7 @@
 title: "GMB Union: AI in Your Hands"
 summary: "Online AI sessions for education support staff, run for the GMB union."
 category: "training"
+tags: ["ai", "education"]
 year: "2026"
 order: 2
 cover: "/covers/gmb-ai-in-your-hands.jpg"

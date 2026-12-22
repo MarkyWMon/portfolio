@@ -1,15 +1,16 @@
 ---
 import '../styles/global.css';
 interface Props { title: string; description?: string; image?: string; current?: string }
-const { title, description = 'Mark Monahan: AI strategy, data and digital leadership in education.', image = '/covers/student-ai-tutors.jpg', current } = Astro.props;
+const { title, description = 'Mark Monahan: teacher and Vice Principal at BHASVIC, building AI tools with teachers and contributing to national work on AI in education.', image = '/covers/student-ai-tutors.jpg', current } = Astro.props;
+const site = 'https://portfolio.markmonahan.co.uk';
+const canonical = new URL(Astro.url.pathname, site).href;
+const ogImage = new URL(image, site).href;
 const nav = [
-  { href: '/#sector', label: 'National' },
-  { href: '/#work', label: 'Projects' },
-  { href: '/#training', label: 'Training' },
-  { href: '/#speaking', label: 'Speaking' },
-  { href: '/#writing', label: 'Writing' },
-  { href: '/approach/', label: 'Approach' },
-  { href: '/career/', label: 'Career' },
+  { href: '/work/', label: 'Work' },
+  { href: '/#sector', label: 'National work' },
+  { href: '/#speaking', label: 'Speaking & writing' },
+  { href: '/#about', label: 'About' },
+  { href: 'mailto:mark@monahan.uk', label: 'Contact' },
 ];
 ---
 <!doctype html>
@@ -19,20 +20,25 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonical} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:image" content={image} />
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="site">
-    <div class="wrap">
+    <div class="wrap bar">
       <a class="brand" href="/">Mark Monahan</a>
-      <nav class="main" aria-label="Main">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main" id="main-nav" aria-label="Main">
         {nav.map((n) => <a href={n.href} aria-current={current === n.label ? 'page' : undefined}>{n.label}</a>)}
       </nav>
     </div>
@@ -40,9 +46,19 @@ const nav = [
   <main id="content"><slot /></main>
   <script is:inline>
     (() => {
-      const h1 = document.querySelector('.hero h1'), head = document.querySelector('header.site');
-      if (!h1 || !head) return;
-      const check = () => head.classList.toggle('brand-hidden', h1.getBoundingClientRect().bottom > head.offsetHeight);
+      const head = document.querySelector('header.site');
+      const btn = head.querySelector('.menu-btn'), nav = head.querySelector('#main-nav');
+      const close = (focus) => { btn.setAttribute('aria-expanded', 'false'); head.classList.remove('open'); if (focus) btn.focus(); };
+      btn.addEventListener('click', () => {
+        const open = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', String(open)); head.classList.toggle('open', open);
+        if (open) nav.querySelector('a')?.focus();
+      });
+      nav.addEventListener('click', (e) => { if (e.target.closest('a')) close(false); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && head.classList.contains('open')) close(true); });
+      const name = document.querySelector('.hero .name');
+      if (!name) return;
+      const check = () => head.classList.toggle('brand-hidden', name.getBoundingClientRect().bottom > head.offsetHeight);
       check();
       addEventListener('scroll', check, { passive: true });
       addEventListener('resize', check);
@@ -50,8 +66,8 @@ const nav = [
   </script>
   <footer class="site">
     <div class="wrap">
-      <p>Mark Monahan · Vice Principal (Digital &amp; Communications), BHASVIC · Brighton, UK</p>
-      <p><a href="mailto:mark@monahan.uk">mark@monahan.uk</a> · <a href="https://monahan.uk">monahan.uk</a> · <a href="https://www.linkedin.com/in/markwmonahan">LinkedIn</a></p>
+      <p><b>Mark Monahan</b> · Vice Principal (Digital &amp; Communications), BHASVIC · Brighton and Hove</p>
+      <p><a href="mailto:mark@monahan.uk">mark@monahan.uk</a> · <a href="https://www.linkedin.com/in/markwmonahan">LinkedIn</a> · <a href="/work/">All work</a> · <a href="/career/">Career history</a> · <a href="/approach/">Approach to AI</a></p>
     </div>
   </footer>
 </body>

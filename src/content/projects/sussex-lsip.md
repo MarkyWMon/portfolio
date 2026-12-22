@@ -2,6 +2,7 @@
 title: "Sussex LSIP: Digital and AI Skills Advisory Group"
 summary: "Education representative on the Sussex Local Skills Improvement Plan's Priority 2 advisory group."
 category: "sector"
+tags: ["ai", "education"]
 year: "2026–present"
 order: 6
 cover: "/covers/sussex-lsip.jpg"

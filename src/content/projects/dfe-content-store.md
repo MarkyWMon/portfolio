@@ -2,6 +2,7 @@
 title: "DfE AI Education Content Store: FE Discovery"
 summary: "Consulted by Faculty, working for the Department for Education, on extending its AI Education Content Store into further education."
 category: "sector"
+tags: ["ai", "education"]
 year: "2025"
 order: 3
 cover: "/covers/dfe-content-store.jpg"

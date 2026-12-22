@@ -2,6 +2,7 @@
 title: "SFCA: Governance and AI"
 summary: "Sole-authored chapter in the Sixth Form Colleges Association's Developments in AI series."
 category: "writing"
+tags: ["ai", "leadership"]
 year: "2024"
 order: 1
 cover: "/covers/sfca-governance-and-ai.jpg"

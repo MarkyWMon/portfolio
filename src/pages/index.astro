@@ -1,60 +1,204 @@
 ---
 import Base from '../layouts/Base.astro';
-import Card from '../components/Card.astro';
-import { getCollection } from 'astro:content';
-import { sections } from '../data';
-const all = (await getCollection('projects')).filter((p) => !p.data.draft);
-const by = (c: string) => all.filter((p) => p.data.category === c).sort((a, b) => a.data.order - b.data.order);
+import { facts } from '../facts';
+import { national } from '../data';
+
+const selected = [
+  {
+    href: '/projects/college-data/',
+    img: '/covers/college-data.jpg',
+    kicker: 'Data leadership',
+    title: 'Redesigning data services at BHASVIC',
+    text: 'Starting from 2.6 out of 5 on Jisc’s data maturity framework, we gave every dataset a named owner and began building a governed data warehouse. Jisc published a case study on the work.',
+  },
+  {
+    href: '/projects/agent-build-process/',
+    img: '/covers/agent-build-process.jpg',
+    kicker: 'AI engineering',
+    title: 'How I check an AI tutor brief before we build',
+    text: 'A Claude skill I wrote checks a teacher’s specification against 18 requirements and gives practical feedback on the gaps.',
+  },
+  {
+    href: '/projects/sortinghat/',
+    img: '/covers/sortinghat.jpg',
+    kicker: 'Software I built',
+    title: 'SortingHat: modelling sixth form places',
+    text: 'A web app for exploring course allocations across around 3,300 applicants and 51 courses, with no student personal data stored.',
+  },
+];
+
+const principles = [
+  {
+    title: 'Teaching decides what the tool does',
+    text: 'Each tutor starts from a teacher’s learning goal. They give a nudge before a method and a method before any worked step, so students still do the thinking.',
+    href: '/projects/student-ai-tutors/',
+    link: 'See it in the AI tutors',
+  },
+  {
+    title: 'Nothing reaches students untested',
+    text: 'Every tutor is red-teamed with hard questions, then accepted by its teacher owner before release. Failed checks go back for revision and retesting.',
+    href: '/projects/agent-build-process/',
+    link: 'See the build and release process',
+  },
+  {
+    title: 'People stay in charge',
+    text: 'The college owns and governs the AI it uses. Agents that publish anything or handle sensitive data show their output to a person first, and there is always someone to turn to when an agent fails.',
+    href: '/projects/ai-governance/',
+    link: 'See the AI governance work',
+  },
+];
+
+const steps = [
+  ['A teacher describes the need', 'They complete a specification for the tutor.'],
+  ['The brief is checked', 'A Claude skill checks 18 requirements. Incomplete briefs go back with suggested wording.'],
+  ['The tutor is built', 'In Microsoft Copilot Studio, from approved subject material.'],
+  ['It is red-teamed', 'Evaluation and adversarial tests. Failures lead to revision and retesting.'],
+  ['The teacher signs it off', 'Unresolved issues go back to the team before release.'],
+  ['Use is monitored', 'We review what students do and what needs improving.'],
+];
 ---
-<Base title="Mark Monahan · Portfolio">
+<Base title="Mark Monahan · AI in education, from policy to working products">
   <section class="hero">
     <div class="wrap hero-grid">
-      <div>
-      <h1>Mark Monahan</h1>
-      <p class="role">Vice Principal (Digital &amp; Communications), BHASVIC</p>
-      <p class="lead">I lead AI, data and digital at BHASVIC and work nationally on AI in education. I sat on the Department for Education's AI Guidance Advisory Board and the Sixth Form Colleges Association's AI Taskforce, and have contributed to UK Government and DfE work on generative AI in schools and colleges.</p>
-      <p>At BHASVIC, one of the UK's highest-performing sixth form colleges, regularly in the top 5% nationally, I am responsible for AI, data, technology, cyber security, communications and admissions for around 4,000 students. I have worked in education for nearly 30 years, 12 of them on senior leadership teams.</p>
-      <div class="contact"><a href="mailto:mark@monahan.uk">mark@monahan.uk</a><a href="https://www.linkedin.com/in/markwmonahan">LinkedIn</a><a href="/career/">Career history</a><a href="/approach/">Approach to AI</a></div>
+      <div class="hero-copy">
+        <p class="name">Mark Monahan</p>
+        <h1>From AI policy to working products.</h1>
+        <p class="lead">I’m a teacher and Vice Principal at BHASVIC, a sixth form college in Brighton and Hove. I lead digital transformation, build AI tools with teachers and contribute to national work on AI in education.</p>
+        <div class="actions">
+          <a class="btn primary" href="/projects/student-ai-tutors/">Read the AI tutor case study</a>
+          <a class="btn ghost" href="/approach/">How I approach AI</a>
+        </div>
       </div>
       <img class="portrait" src="/img/mark.jpg" alt="Mark Monahan" width="800" height="960" />
     </div>
-    <div class="wrap">
-      <div class="national">
-        <h2>National work on AI</h2>
-        <ul>
-          <li><a href="/projects/dfe-ai-advisory/"><b>Department for Education</b><span>AI Guidance Advisory Board member, 2025–2026</span></a></li>
-          <li><a href="/projects/open-innovation-team/"><b>UK Government Open Innovation Team</b><span>Research for the DfE on generative AI, 2024</span></a></li>
-          <li><a href="/projects/dfe-content-store/"><b>DfE AI Education Content Store</b><span>FE discovery consultation with Faculty, 2025</span></a></li>
-          <li><a href="/projects/sfca-ai-taskforce/"><b>Sixth Form Colleges Association</b><span>AI Taskforce member and author, 2024</span></a></li>
-          <li><a href="/projects/jisc-case-study/"><b>Jisc</b><span>Data Matters 2026 speaker, and case study on our data work</span></a></li>
-          <li><a href="/projects/aoc-conference-2026/"><b>Association of Colleges</b><span>Annual conference speaker, 2026</span></a></li>
-          <li><a href="/projects/cfo-coo-ai-panel/"><b>AI in Education CFO and COO Panel</b><span>Member, with techUK and ASCL</span></a></li>
-          <li><a href="/projects/cambridge-ai-pedagogy/"><b>Cambridge AI pedagogy programme</b><span>Co-lead, with Hills Road and AIME</span></a></li>
-        </ul>
-      </div>
+  </section>
+
+  <section class="scale" aria-label="Scale and reach">
+    <div class="wrap figures">
+      {[facts.tutors, facts.tutorStudents, facts.collegeSize].map((f) => (
+        <div class="figure"><b>{f.value}</b><span>{f.label}</span>{f.period !== '2026' && f.period !== 'December 2026' && <small>{f.period}</small>}</div>
+      ))}
     </div>
   </section>
-  <section class="group" id="featured">
+
+  <section class="block" id="featured">
     <div class="wrap">
-      <h2>Featured case study</h2>
-      <a class="featured" href="/projects/student-ai-tutors/">
-        <img src="/covers/student-ai-tutors.jpg" alt="" width="1600" height="900" />
-        <div class="body">
-          <span class="tag">Case study</span>
-          <h3>Build Your Own Donkey: 15 governed AI tutors</h3>
-          <p>How BHASVIC built subject AI tutors in Copilot Studio, each owned by a teacher and tested before release, and what the first term of real use showed.</p>
-          <div class="nums"><div><b>1,362</b><span>students</span></div><div><b>15</b><span>subject tutors</span></div><div><b>1,051</b><span>regular users</span></div></div>
+      <p class="eyebrow">Featured case study</p>
+      <div class="feature">
+        <div class="feature-copy">
+          <h2><a href="/projects/student-ai-tutors/">Building and deploying 15 AI tutors with teachers</a></h2>
+          <p>Each tutor follows a subject specification and has a teacher responsible for it. The case study shows how we decided what the tutors should do, how we tested them before students got access, and what the first term of use showed.</p>
+          <p class="source">{facts.tutorStudents.value} {facts.tutorStudents.label}, {facts.tutorStudents.period}. Source: {facts.tutorStudents.source}.</p>
+          <a class="btn primary" href="/projects/student-ai-tutors/">Read the case study</a>
         </div>
-      </a>
+        <ol class="flow" aria-label="How a tutor gets built">
+          {steps.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}
+        </ol>
+      </div>
     </div>
   </section>
-  {sections.map((s) => by(s.id).length > 0 && (
-    <section class="group" id={s.id}>
-      <div class="wrap">
-        <h2>{s.label}</h2>
-        <p class="intro">{s.intro}</p>
-        <div class="cards">{by(s.id).map((p) => <Card p={p} />)}</div>
+
+  <section class="block alt" id="work">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>Selected work</h2>
+        <a class="more" href="/work/">View all projects →</a>
       </div>
-    </section>
-  ))}
+      <div class="selected">
+        {selected.map((s) => (
+          <a class="sel" href={s.href}>
+            <img src={s.img} alt="" width="1600" height="900" loading="lazy" />
+            <span class="kicker">{s.kicker}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="sector">
+    <div class="wrap two-col">
+      <div>
+        <span id="national" class="anchor"></span>
+        <h2>National policy and sector leadership</h2>
+        <p class="intro">I bring the experience of teachers, students and college leaders into discussions about how education organisations use AI. My work includes government research interviews, advisory roles and published guidance for the sixth form sector.</p>
+        <a class="output" href="/projects/open-innovation-team/">
+          <span class="kicker">Public output</span>
+          <b>UK Government Open Innovation Team research on generative AI in schools and colleges</b>
+          <span>I was interviewed for the 2024 research, and a quotation was included in its report.</span>
+        </a>
+      </div>
+      <ul class="rows">
+        {national.map((n) => (
+          <li><a href={n.href}><b>{n.org}</b><span class="role">{n.role}</span><span class="when">{n.when}</span><span class="arrow" aria-hidden="true">→</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="principles">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>How I work</h2>
+        <a class="more" href="/approach/">Full approach to AI →</a>
+      </div>
+      <div class="principles3">
+        {principles.map((p, i) => (
+          <div class="pr"><span class="num">{i + 1}</span><h3>{p.title}</h3><p>{p.text}</p><a href={p.href}>{p.link} →</a></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="speaking">
+    <div class="wrap">
+      <h2>Speaking, training and writing</h2>
+      <div class="trio">
+        <div class="tri">
+          <span class="kicker">Recorded talk</span>
+          <a class="tri-img" href="/projects/build-your-own-donkey/"><img src="/covers/build-your-own-donkey.jpg" alt="" width="1600" height="900" loading="lazy" /></a>
+          <h3><a href="/projects/build-your-own-donkey/">Build Your Own Donkey: governed AI agents in a college</a></h3>
+          <p>Jisc AI in FE community, 16 June 2026.</p>
+          <a class="more" href="/work/?filter=speaking">All talks →</a>
+        </div>
+        <div class="tri">
+          <span id="training" class="anchor"></span>
+          <span class="kicker">Training programme</span>
+          <a class="tri-img" href="/projects/whole-staff-ai-training/"><img src="/covers/whole-staff-ai-training.jpg" alt="" width="1600" height="900" loading="lazy" /></a>
+          <h3><a href="/projects/whole-staff-ai-training/">AI training for every member of staff</a></h3>
+          <p>INSET and role-specific sessions for teaching, support and technical staff, from 2024.</p>
+          <a class="more" href="/work/?filter=training">All training →</a>
+        </div>
+        <div class="tri">
+          <span id="writing" class="anchor"></span>
+          <span class="kicker">Publication</span>
+          <a class="tri-img" href="/projects/sfca-governance-and-ai/"><img src="/covers/sfca-governance-and-ai.jpg" alt="" width="1600" height="900" loading="lazy" /></a>
+          <h3><a href="/projects/sfca-governance-and-ai/">Governance and AI</a></h3>
+          <p>My chapter in the Sixth Form Colleges Association’s Developments in AI series, 2024.</p>
+          <a class="more" href="/work/?filter=writing">All writing →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="about">
+    <div class="wrap two-col">
+      <div>
+        <h2>About</h2>
+        <p>I have worked in education for nearly 30 years, starting as a teacher of business and media, and have spent 12 years on senior leadership teams. Since 2023 I have been Vice Principal (Digital &amp; Communications) at BHASVIC, responsible for AI, data, technology, cyber security, communications and admissions for around 4,000 students.</p>
+        <p class="contact-links"><a href="mailto:mark@monahan.uk">mark@monahan.uk</a><a href="https://www.linkedin.com/in/markwmonahan">LinkedIn</a></p>
+      </div>
+      <div>
+        <h3 class="small-h">Career</h3>
+        <ul class="career-mini">
+          <li><span>2023–now</span><b>Vice Principal (Digital &amp; Communications)</b>BHASVIC, Hove</li>
+          <li><span>2014–2023</span><b>Assistant Principal, IT &amp; Innovation, and Sixth Form</b>The Sir Robert Woodard Academy, Lancing</li>
+          <li><span>2007–2014</span><b>Coordinator of Business, Media &amp; ICT</b>Harris Academy Bermondsey, London</li>
+          <li><span>1997–2006</span><b>Director of Vocational Education, Business &amp; Media</b>John Kelly Girls’ Technology College, London</li>
+        </ul>
+        <a class="more" href="/career/">Full career history →</a>
+      </div>
+    </div>
+  </section>
 </Base>

@@ -2,6 +2,7 @@
 title: "BHASVIC Brand Kit and Document Tools"
 summary: "Turning the college's new visual identity into a reusable design system for dashboards, motion graphics and documents."
 category: "work"
+tags: ["communications", "ai"]
 year: "2026"
 order: 10
 cover: "/covers/brand-kit.jpg"
