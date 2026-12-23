@@ -6,7 +6,7 @@ tags: ["ai", "education"]
 year: "2025–present"
 order: 0
 cover: "/covers/student-ai-tutors.jpg"
-role: "Programme lead"
+role: "Technical lead"
 status: "Live with students; Maths Hint Hub in teacher testing"
 tech: "Microsoft Copilot Studio, Teams, Entra ID, Dataverse, Claude Code"
 videoBelow: true
@@ -37,9 +37,9 @@ So the question was never whether to allow AI. It was whether the college would 
 
 ## My contribution
 
-I lead the programme. That has meant:
+I lead the technical work of the team, steering which tools we adopt and how we use them to reach the goal: governed tutors that teach the way our teachers would. That has included:
 
-- deciding, with colleagues, to build our own tutors rather than wait for a vendor product;
+- choosing to build our own tutors in Copilot Studio rather than wait for a vendor product;
 - setting the rules every tutor follows: a teacher owner, staged help rather than answers, testing before release;
 - writing the Claude skill that checks each teacher's specification before anything is built;
 - setting up the release process from development to test to production, with approval steps;

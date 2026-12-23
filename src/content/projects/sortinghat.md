@@ -2,7 +2,7 @@
 title: "SortingHat: modelling sixth form places"
 summary: "A web app I built with an AI coding tool for modelling sixth form course allocations across about 3,300 applicants and 51 courses, with no student personal data stored."
 role: "Designer and builder"
-status: "Planning and modelling tool"
+status: "In development, with initial user feedback"
 tech: "Next.js, TypeScript, Firestore, Firebase App Hosting, Entra ID, Google Antigravity"
 category: "work"
 tags: ["ai", "data"]
@@ -47,7 +47,7 @@ I had an external developer review the code. All 12 findings, 5 high priority an
 - Printable user guides in PDF and Word, process diagrams and a full changelog.
 ## Results and limitations
 
-SortingHat is a tool for modelling allocation scenarios and staffing options. This page does not claim results from a live admissions round: none have been published or compared with the spreadsheet method.
+SortingHat is still in development. Colleagues have started using it and giving initial feedback, which is shaping the next releases. It has not yet run a full admissions round, so there are no results to compare with the spreadsheet method yet.
 
 ## Technical detail
 
