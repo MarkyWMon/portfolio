@@ -1,11 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-const roles = [
-  { when: 'Aug 2023 – present', title: 'Vice Principal (Digital & Communications)', org: 'BHASVIC (Brighton, Hove & Sussex Sixth Form College), Hove', text: "Member of the senior leadership team at BHASVIC, a sixth form college with around 4,000 students. Reports to governors on digital, data and cyber assurance. Responsible for AI, data, technology, cyber security, campus technology, brand, communications and admissions.", current: true },
-  { when: 'Sep 2014 – Aug 2023', title: 'Assistant Principal, IT & Innovation, and Sixth Form', org: 'The Sir Robert Woodard Academy, Lancing', text: 'Led IT and innovation, including a site-wide infrastructure redevelopment and the move to the cloud, and led the academy and community remote-education response during COVID-19. Led the sixth form and all post-16 provision, careers and employer relationships, marketing and communications. Created the W6 sixth form brand and taught Digital Media.' },
-  { when: 'Sep 2007 – Aug 2014', title: 'Coordinator of Business, Media & ICT', org: 'Harris Academy Bermondsey, London', text: 'Also Subject Leader for Business Studies, Director of Academy Specialisms, Head of Vocational Education and Edexcel BTEC Quality Nominee. Taught television and radio production.' },
-  { when: 'Sep 1997 – Jul 2006', title: 'Director of Vocational Education, Business & Media, and Deputy Sixth Form', org: "John Kelly Girls' Technology College, London", text: 'Concurrently UK Pilot Programme Lead and teacher trainer for the Network for Teaching Entrepreneurship (2000–2005). Named UK Entrepreneurship Teacher of the Year.' },
-];
+import { roles } from '../cv';
 ---
 <Base title="Career · Mark Monahan" current="Career">
   <section class="project-hero">
@@ -15,12 +10,13 @@ const roles = [
     </div>
   </section>
   <div class="wrap" style="padding-top:40px">
-    <div class="timeline">
-      {roles.map((r) => (
-        <div class={`role-card${r.current ? ' current' : ''}`}>
-          <div class="when">{r.when}</div>
-          <div><h3>{r.title}</h3><div class="org">{r.org}</div><p>{r.text}</p></div>
-        </div>
+    <div class="cv-roles-page">
+      {roles.map((r, i) => (
+        <article class={`cv-role${i === 0 ? ' current' : ''}`}>
+          <header><h3>{r.title}</h3><p class="org">{r.org}</p><p class="when">{r.when}</p></header>
+          {r.responsibilities && <p class="resp"><b>Responsibilities.</b> {r.responsibilities}</p>}
+          <ul class="impact">{r.impact.map((m) => <li><b>{m.label}:</b> {m.text}{m.href && <> <a class="ev" href={m.href}>See the work →</a></>}</li>)}</ul>
+        </article>
       ))}
     </div>
 
@@ -69,16 +65,7 @@ const roles = [
           <li>Formal thanks from the UK Government's Open Innovation Team for contributing to its research on generative AI in schools and colleges, 2024</li>
         </ul>
       </div>
-      <div class="panel">
-        <h2>Earlier work at Woodard</h2>
-        <ul>
-          <li>Remote teaching from the first day of the COVID-19 closure, with guidance for staff and parents, and open evenings, options evenings, assemblies and parents' evenings moved online.</li>
-          <li>Moved email to the cloud in 2019, then planned and managed a three-year infrastructure and classroom technology programme.</li>
-          <li>Rebuilt careers provision with the local business community.</li>
-          <li>Created the W6 sixth form brand, followed by a prospectus redesign, website rebuild and open evening film.</li>
-          <li>A live Power BI attendance and behaviour dashboard on Snowflake and Arbor for heads of year.</li>
-        </ul>
-      </div>
+
       <div class="panel">
         <h2>Technical toolset</h2>
         <ul>
