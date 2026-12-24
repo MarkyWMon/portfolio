@@ -405,3 +405,14 @@ footer.site a{color:var(--ink)}
 .article>*{min-width:0}@media (max-width:860px){.article{grid-template-columns:minmax(0,1fr)}}
 
 .ref-quote{margin:0 0 36px;padding:0 0 0 22px;border-left:4px solid var(--accent)}.ref-quote p{font-size:clamp(19px,2vw,24px);font-weight:600;line-height:1.4;margin:0 0 12px;color:var(--ink)}.ref-quote footer{color:var(--muted);font-size:15px}
+
+.talk-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:12px;margin:0 0 36px}
+.tile{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--ink);padding:18px 16px 16px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.tile:hover{border-top-color:var(--accent);transform:translateY(-2px)}
+.tile-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.tile svg{width:30px;height:30px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile-kind{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tile strong{font-size:17px;line-height:1.25;font-weight:700}
+.tile-where{font-size:14px;color:var(--muted);line-height:1.35}
+.tile-when{font-size:13px;font-weight:700;margin-top:auto;padding-top:8px}
+@media (max-width:560px){.talk-tiles{grid-template-columns:1fr 1fr}.tile{padding:14px 12px}.tile strong{font-size:15px}.tile-kind{font-size:10.5px}}
