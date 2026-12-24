@@ -16,4 +16,8 @@ The session, "Redesigning data services: a strategic approach for further educat
 
 I spoke as a practitioner applying Jisc's data maturity work to my own college's transformation: starting from the Jisc data maturity assessment, then the changes to ownership, governance, roles and reporting that followed. The same story later became the talk "If you don't own your data, who will?" at the AoC annual conference and Real MIS in late 2026.
 
+Afterwards, Robin Ghurbhurun, Jisc's UK managing director for further education and skills, wrote on LinkedIn:
+
+> "Excellent facilitated insight from Karen Wilson, deputy principal at Lakes College and Mark Monahan at BHASVIC sharing how they have approached the strategic redesign of their data services with Jisc data analytics support. This has led to addressing the challenges around data ownership and engagement following periods of change whilst simultaneously seeing increases in demand for data."
+
 See [Redesigning data services at BHASVIC](/projects/college-data/).
