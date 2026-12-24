@@ -26,6 +26,6 @@ export const national = [
   { org: 'UK Government Open Innovation Team', role: 'Expert interview for research on generative AI in schools and colleges', when: '2024', href: '/projects/open-innovation-team/' },
   { org: 'Faculty, working for the Department for Education', role: 'Consultation on extending the AI Education Content Store into further education', when: '2025', href: '/projects/dfe-content-store/' },
   { org: 'Sixth Form Colleges Association', role: 'AI Taskforce member and contributing author', when: '2024', href: '/projects/sfca-ai-taskforce/' },
-  { org: 'AI in Education CFO and COO Panel', role: 'Panel member, with techUK and ASCL', when: '2024–2026', href: '/projects/cfo-coo-ai-panel/' },
+  { org: 'AI in Education COO Panel', role: 'Panel member, with techUK and ASCL', when: '2024–2026', href: '/projects/cfo-coo-ai-panel/' },
   { org: 'Sussex Local Skills Improvement Plan', role: 'Education representative on the Priority 2 Action Advisory Group', when: '2026–present', href: '/projects/sussex-lsip/' },
 ] as const;
