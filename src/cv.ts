@@ -89,6 +89,7 @@ export const references = [
   { when: 'Sep 2026', title: 'AI in FE member stories: learning from real college experiences', where: 'Jisc National Centre for AI blog: my work building custom tutors in Copilot Studio', href: 'https://nationalcentreforai.jiscinvolve.org/wp/2026/09/14/ai-in-fe-member-stories-learning-from-real-college-experiences/' },
   { when: 'Jun 2026', title: 'AI in FE: responsible AI research skills and building academic AI agents', where: 'Jisc National Centre for AI blog: write-up of Build Your Own Donkey', href: 'https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/' },
   { when: 'Jan 2026', title: 'Data Matters 2026 panel', where: 'LinkedIn post by Robin Ghurbhurun, Jisc’s UK managing director for FE and skills', href: 'https://lnkd.in/p/eXvApDBm' },
+  { when: '2024–2026', title: 'Chief Operating Officers Panel: members', where: 'AI in Education charity: lists me as a panel member', href: 'https://www.ai-in-education.co.uk/panels/chief-operating-officers-coo-panel' },
 ];
 
 export const talks = [
