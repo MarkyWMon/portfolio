@@ -85,7 +85,7 @@ export const recognition = [
 
 export const talks = [
   { when: 'Dec 2026', title: 'If you don’t own your data, who will?', where: 'Real MIS Senior Leadership Conference', href: '/projects/real-mis-2026/' },
-  { when: 'Nov 2026', title: 'If you don’t own your data, who will?', where: 'Association of Colleges annual conference', href: '/projects/aoc-conference-2026/' },
+  { when: 'Nov 2026', title: 'If you don’t own your data, who will?', where: 'Association of Colleges annual conference, with Jisc', href: '/projects/aoc-conference-2026/' },
   { when: 'Jun 2026', title: 'Future Skills After AI (panel)', where: 'Silicon Brighton EVOLVE 26', href: '/projects/silicon-brighton-evolve-2026/' },
   { when: 'Jun 2026', title: 'Build Your Own Donkey: governed AI agents in a college', where: 'Jisc AI in FE community', href: '/projects/build-your-own-donkey/' },
   { when: 'Jan 2026', title: 'Redesigning data services in FE (panel)', where: 'Jisc Data Matters', href: '/projects/jisc-data-matters-2026/' },
