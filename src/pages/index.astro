@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { facts } from '../facts';
 import { national } from '../data';
-import { profile, roles, strengths, education, recognition, talks, writing } from '../cv';
+import { profile, roles, strengths, education, recognition, references, talks, writing } from '../cv';
 
 const selected = [
   { href: '/projects/student-ai-tutors/', img: '/covers/student-ai-tutors.jpg', kicker: 'Featured case study', title: 'Building and deploying 15 AI tutors', text: 'How we decided what the tutors should do, tested them before students got access, and what the first term of use showed.' },
@@ -132,7 +132,23 @@ const selected = [
     </div>
   </section>
 
-  <section class="block" id="skills">
+  <section class="block" id="references">
+    <div class="wrap cv-grid">
+      <h2 class="cv-h">What others say</h2>
+      <div>
+        <blockquote class="ref-quote">
+          <p>“Excellent facilitated insight from … Mark Monahan at BHASVIC sharing how they have approached the strategic redesign of their data services with Jisc data analytics support.”</p>
+          <footer>Robin Ghurbhurun, UK managing director for further education and skills, Jisc. <a href="https://lnkd.in/p/eXvApDBm">LinkedIn, January 2026 ↗</a></footer>
+        </blockquote>
+        <h3 class="small-h">Published references</h3>
+        <ul class="dated">
+          {references.map((t) => <li><span>{t.when}</span><a href={t.href}>{t.title} ↗</a><em>{t.where}</em></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="skills">
     <div class="wrap cv-grid">
       <h2 class="cv-h">Strengths, education and recognition</h2>
       <div class="three-lists">
@@ -150,7 +166,7 @@ const selected = [
     </div>
   </section>
 
-  <section class="block alt" id="contact">
+  <section class="block" id="contact">
     <div class="wrap cv-grid">
       <h2 class="cv-h">Contact</h2>
       <div>

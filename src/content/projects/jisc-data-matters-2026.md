@@ -8,7 +8,7 @@ date: "21 January 2026"
 order: 5
 cover: "/covers/jisc-data-matters-2026.jpg"
 gallery: [{"src": "/img/jisc-data-matters-panel.jpg", "alt": "Mark Monahan standing with the panel as the chair introduces the session to a seated audience, with the slide Redesigning data services: a strategic approach for further education on screen", "caption": "The panel at Data Matters 2026, Birmingham"}]
-links: [{"label": "Redesigning data services at BHASVIC", "href": "/projects/college-data/"}, {"label": "Jisc case study: data transformation at BHASVIC", "href": "/projects/jisc-case-study/"}]
+links: [{"label": "Redesigning data services at BHASVIC", "href": "/projects/college-data/"}, {"label": "Robin Ghurbhurun (Jisc) on LinkedIn", "href": "https://lnkd.in/p/eXvApDBm"}, {"label": "Jisc case study: data transformation at BHASVIC", "href": "/projects/jisc-case-study/"}]
 ---
 I was a panel speaker at Jisc's national Data Matters 2026 conference, held at The Rep in Birmingham on 21 January 2026.
 

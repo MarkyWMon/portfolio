@@ -11,7 +11,7 @@ status: "Live with students; Maths Hint Hub in teacher testing"
 tech: "Microsoft Copilot Studio, Teams, Entra ID, Dataverse, Claude Code"
 videoBelow: true
 video: {"id": "p52j1AcTFz4", "title": "Build Your Own Donkey: Jisc AI in FE community session, June 2026", "embed": false}
-links: [{"label": "Watch the Jisc session on YouTube", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}, {"label": "How I check a tutor brief before we build", "href": "/projects/agent-build-process/"}, {"label": "Build Your Own Donkey talk", "href": "/projects/build-your-own-donkey/"}, {"label": "Jisc National Centre for AI write-up", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/"}]
+links: [{"label": "Watch the Jisc session on YouTube", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}, {"label": "How I check a tutor brief before we build", "href": "/projects/agent-build-process/"}, {"label": "Build Your Own Donkey talk", "href": "/projects/build-your-own-donkey/"}, {"label": "Jisc National Centre for AI write-up", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/"}, {"label": "Jisc AI in FE member stories, September 2026", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/09/14/ai-in-fe-member-stories-learning-from-real-college-experiences/"}]
 ---
 
 <div class="kpis">

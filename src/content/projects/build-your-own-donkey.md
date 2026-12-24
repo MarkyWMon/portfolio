@@ -8,7 +8,7 @@ date: "16 June 2026"
 order: 4
 cover: "/covers/build-your-own-donkey.jpg"
 video: {"id": "p52j1AcTFz4", "title": "Jisc AI in FE Community Session: BHASVIC, Mark Monahan, June 2026", "embed": false}
-links: [{"label": "Watch on YouTube (Jisc)", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}, {"label": "Jisc National Centre for AI write-up of the session", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/"}]
+links: [{"label": "Watch on YouTube (Jisc)", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}, {"label": "Jisc National Centre for AI write-up of the session", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/"}, {"label": "Jisc National Centre for AI: AI in FE member stories, September 2026", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/09/14/ai-in-fe-member-stories-learning-from-real-college-experiences/"}]
 ---
 
 A session for Jisc's teaching and learning community on how a college can govern, build and deploy AI inside the institution rather than leaving staff and students to use ungoverned tools. Recorded for Jisc's AI in FE community in June 2026.

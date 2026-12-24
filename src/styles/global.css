@@ -403,3 +403,5 @@ footer.site a{color:var(--ink)}
 .avatar{width:clamp(96px,11vw,150px);height:clamp(96px,11vw,150px);object-fit:cover;object-position:50% 18%;border-radius:50%;flex:none}
 @media (max-width:500px){.id-row{gap:16px}.avatar{width:84px;height:84px}.cv-hero h1{font-size:44px}}
 .article>*{min-width:0}@media (max-width:860px){.article{grid-template-columns:minmax(0,1fr)}}
+
+.ref-quote{margin:0 0 36px;padding:0 0 0 22px;border-left:4px solid var(--accent)}.ref-quote p{font-size:clamp(19px,2vw,24px);font-weight:600;line-height:1.4;margin:0 0 12px;color:var(--ink)}.ref-quote footer{color:var(--muted);font-size:15px}

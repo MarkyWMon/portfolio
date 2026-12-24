@@ -83,6 +83,14 @@ export const recognition = [
   'Formal thanks from the UK Government’s Open Innovation Team for contributing to its research on generative AI, 2024',
 ];
 
+export const references = [
+  { when: 'Nov 2026', title: 'Jisc at the AoC annual conference 2026', where: 'Jisc events: lists my session, co-presented with Jisc’s data manager', href: 'https://www.jisc.ac.uk/events/jisc-at-the-aoc-annual-conference-2026' },
+  { when: 'Sep 2026', title: 'From understanding to change: data transformation at BHASVIC', where: 'Jisc case study', href: 'https://www.jisc.ac.uk/case-studies/from-understanding-to-change-data-transformation-at-bhasvic' },
+  { when: 'Sep 2026', title: 'AI in FE member stories: learning from real college experiences', where: 'Jisc National Centre for AI blog: my work building custom tutors in Copilot Studio', href: 'https://nationalcentreforai.jiscinvolve.org/wp/2026/09/14/ai-in-fe-member-stories-learning-from-real-college-experiences/' },
+  { when: 'Jun 2026', title: 'AI in FE: responsible AI research skills and building academic AI agents', where: 'Jisc National Centre for AI blog: write-up of Build Your Own Donkey', href: 'https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/' },
+  { when: 'Jan 2026', title: 'Data Matters 2026 panel', where: 'LinkedIn post by Robin Ghurbhurun, Jisc’s UK managing director for FE and skills', href: 'https://lnkd.in/p/eXvApDBm' },
+];
+
 export const talks = [
   { when: 'Dec 2026', title: 'If you don’t own your data, who will?', where: 'Real MIS Senior Leadership Conference', href: '/projects/real-mis-2026/' },
   { when: 'Nov 2026', title: 'If you don’t own your data, who will?', where: 'Association of Colleges annual conference, with Jisc', href: '/projects/aoc-conference-2026/' },
