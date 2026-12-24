@@ -8,10 +8,12 @@ date: "16 June 2026"
 order: 4
 cover: "/covers/build-your-own-donkey.jpg"
 video: {"id": "p52j1AcTFz4", "title": "Jisc AI in FE Community Session: BHASVIC, Mark Monahan, June 2026", "embed": false}
-links: [{"label": "Watch on YouTube (Jisc)", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}]
+links: [{"label": "Watch on YouTube (Jisc)", "href": "https://www.youtube.com/watch?v=p52j1AcTFz4"}, {"label": "Jisc National Centre for AI write-up of the session", "href": "https://nationalcentreforai.jiscinvolve.org/wp/2026/06/23/ai-in-fe-responsible-ai-research-skills-and-building-academic-ai-agents/"}]
 ---
 
 A session for Jisc's teaching and learning community on how a college can govern, build and deploy AI inside the institution rather than leaving staff and students to use ungoverned tools. Recorded for Jisc's AI in FE community in June 2026.
+
+Jisc's National Centre for AI wrote the session up on its blog, "AI in FE: Responsible AI Research Skills and Building Academic AI Agents" (23 June 2026). The write-up picks out the decision to "build the donkey" rather than chase the unicorn, and the aim of agents that give learners scaffolded support rather than full answers.
 
 The title comes from the session's central idea. Most colleges cannot afford a "unicorn": an expensive custom AI platform built by a large development team. BHASVIC built a "donkey" instead: practical, reliable AI agents built with Microsoft tools the college already licensed.
 
